@@ -14,3 +14,46 @@ Om te kijken welk van onze ideeën het beste passen bij de gebruikers hebben we 
 4. docenten
 
 Ons onderzoek bestond uit de volgende vragen:
+
+1. Op welke manier maak je onderscheid tussen de kennis van de opleiding?
+2. Bij hoeveel antwoorden heb je geen vragen meer nodig en wil je een overzicht zien?
+3. Is het nodig om terug te gaan naar alle vragen en antwoorden en die aan te passen wanneer je bij het verkeerde concept uitkomt?
+4. Is het nodig om alle resultaten te zien, ook als het er bijvoorbeeld 50 zijn?
+
+
+### antwoorden van eerste jaars:
+
+|persoon|vraag 1|vraag 2|vraag 3|vraag 4|
+|-|-|-|-|-|
+|1|programmeren, vormgeving, onderzoek|6|terug gaan is handig|nee|
+|2|in vakken, of programmeren, vormgeving en onderzoek|10-5|terug is handig, misschien een menu|nee|
+|3|programmeren of ontwerp|3-4|liever terug|nee|
+|4|praktijk en theorie, ook visueel|5/6|terug gaan|nee|
+
+### antwoorden van tweede jaars:
+
+|persoon|vraag 1|vraag 2|vraag 3|vraag 4|
+|-|-|-|-|-|
+|1|||||
+|2|||||
+|3|||||
+|4|||||
+
+
+### antwoorden van derde jaars:
+
+|persoon|vraag 1|vraag 2|vraag 3|vraag 4|
+|-|-|-|-|-|
+|1|||||
+|2|||||
+|3|||||
+|4|||||
+
+### antwoorden van docenten:
+
+|persoon|vraag 1|vraag 2|vraag 3|vraag 4|
+|-|-|-|-|-|
+|1|||||
+|2|||||
+|3|||||
+|4|||||
