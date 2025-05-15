@@ -53,7 +53,7 @@ Ons onderzoek bestond uit de volgende vragen:
 
 |persoon|vraag 1|vraag 2|vraag 3|vraag 4|
 |-|-|-|-|-|
-|1|||||
+|1 Vasilis|interaction design patterns, technologies, visual design patterns, onderzoek methoden, wetgeving, privacy, en toegankelijkheid, kopje mensen want die vergeten we vaak.|zolang het in een oogopslag te zien is kunnen het er wel 10 zijn|allebei is handig|nee|
 |2|||||
 |3|||||
 |4|||||
