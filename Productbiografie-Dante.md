@@ -29,6 +29,43 @@ Mijn leerdoelen zijn te vinden op de volgende pagina:
 
 Tijdens de Meesterproef blijf ik actief reflecteren op deze leerdoelen en werk ik eraan om hierin te groeien.
 
+### Ontwerp
+
+**Brainstorming**
+
+Maandag kregen we de eerste briefing voor de Meesterproef. Die dag gebruikten we om vragen voor te bereiden voor het gesprek met de opdrachtgever op dinsdag. Tijdens dat eerste gesprek met Ronald ontvingen we de uitgebreide briefing over de CMD Base. We kregen de ruimte om vragen te stellen over het ontwerp en de technische kant van het project. Al onze vragen en inzichten zijn gedocumenteerd op ons Miro-bord.
+
+In het gesprek met Ronald kregen we een goed beeld van de scope van het project. Zoals eerder genoemd in de introductie, bouwen we een uitgebreide database met alle informatie die relevant is voor CMD. Ronald reageerde enthousiast op ons idee om een Google-achtige zoekbalk te gebruiken als startpunt voor de gebruiker. Het doel is om gebruikers zo goed mogelijk te begeleiden, zodat ze uiteindelijk slechts één of een klein aantal relevante resultaten te zien krijgen. Vanuit daar kunnen ze doorklikken naar een detailpagina, waar ze ook gerelateerde termen kunnen verkennen.
+
+Na het gesprek zijn we direct gestart met brainstormen. We formuleerden de volgende design challenge:
+**"Door middel van conversatie met de gebruiker, helpen bij het vinden van zijn/haar beroepstaak of onderwerp."**
+
+Hieronder een paar foto's van onze brainstormsessie:
+
+<img src="https://i.imgur.com/da1ZLY2.jpeg" width="500">
+
+Vivanne en Lorenzo tijdens het brainstormen
+
+<img src="https://i.imgur.com/wTaeSR9.jpeg" width="500">
+
+Resultaten van de Crazy 8-sessie
+
+<img src="https://i.imgur.com/D2vnscB.jpeg" width="500">
+
+De design challenge gevisualiseerd
+
+<img src="https://i.imgur.com/GL9fgV6.jpeg" width="500">
+
+Vroege schets van het ontwerp
+
+**Eerste ontwerp**
+
+Voor het eerste ontwerp starten we met een zoekbalk, gecombineerd met een vragenlijst of een link naar een indexpagina. Zo bieden we verschillende ingangen voor verschillende typen gebruikers – er is voor ieder wat wils.
+
+**Interviews**
+
+Op donderdag hebben we interviews afgenomen met studenten en docenten van de opleiding. De resultaten van dit onderzoek zijn terug te vinden in de productbiografie.
+
 ### Feedback, Vooruitgang & Volgende Week
 
 **Feedback**
