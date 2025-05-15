@@ -66,6 +66,43 @@ Voor het eerste ontwerp starten we met een zoekbalk, gecombineerd met een vragen
 
 Op donderdag hebben we interviews afgenomen met studenten en docenten van de opleiding. De resultaten van dit onderzoek zijn terug te vinden in de productbiografie.
 
+### Ontwikkeling
+
+**Setup**
+
+Na de brainstormsessies hebben we een eenvoudige taakverdeling opgesteld. Mijn rol binnen dit project is voornamelijk gericht op de back-end. Ik ben verantwoordelijk voor het opzetten en onderhouden van de back-endfunctionaliteiten, zoals routing en controllers. Deze taak deel ik met Vivanne.
+
+We zijn begonnen met het opzetten van de basisstructuur van het project. Hiervoor gebruiken we Node.js in combinatie met de volgende packages:
+
+* **Node.js** – Fundament van het project
+* **Express 5** – Voor het opzetten van de back-end
+* **EJS** – Voor server-side templating
+* **Nodemon** – Voor automatisch herladen tijdens ontwikkeling
+* **express-ejs-layouts** – Voor ondersteuning van layouts in EJS
+* **Fuse.js** – Voor fuzzy zoekfunctionaliteit
+* **dotenv** – Voor beheer van omgevingsvariabelen
+
+Met deze tools hebben we een solide basis om op verder te bouwen. We hebben vervolgens de mappenstructuur ingericht en de eerste routing en EJS-bestanden aangemaakt, waaronder de `public` map voor CSS en client-side JavaScript.
+
+**API en Controllers**
+
+Kort na de start ontvingen we van Krijn (beheerder van de database) de API-link naar de Directus-database. In de weken die volgden gaat ons team, Krijn en Ronald samen werken om de database te optimaliseren op basis van onze wensen. Ronald wil het toevoegen en bewerken van informatie zo eenvoudig mogelijk maken – bij voorkeur via een Excel-bestand. Krijn geeft echter de voorkeur aan directe bewerking in Directus.
+
+Op vrijdag hebben we ons eerste reviewgesprek met Ronald, waarin we onze vragen, voortgang en suggesties gaan bespreken.
+
+Op dit moment hebben we een werkende API-koppeling met de database. Ik ben meteen aan de slag gegaan met het opzetten van de basis voor het ophalen en routeren van data. Hiervoor heb ik een API-controller geschreven met twee functies:
+
+* `fetchApiData` – Haalt alle data op
+* `fetchItemById` – Haalt een specifiek item op aan de hand van een ID
+
+Deze functies worden aangeroepen via de bijbehorende routes in Express.
+
+Een belangrijk onderdeel was het implementeren van een zoekfunctie binnen de database. Hiervoor heb ik **Fuse.js** gebruikt, een NPM-bibliotheek voor *fuzzy search*. Dit betekent dat gebruikers niet exact hoeven te typen – kleine spelfouten of ontbrekende hoofdletters worden vergeven. Dit is vooral belangrijk als we willen dat studenten de tool makkelijk en effectief kunnen gebruiken.
+
+Het handige aan Fuse.js is dat je zelf kunt bepalen op welke velden gezocht wordt – bijvoorbeeld op titels, beschrijvingen of andere datavelden.
+
+Vrij snel daarna hadden we een werkende demo met zoekfunctionaliteit. Ook hebben we een indexpagina toegevoegd waarop alle data overzichtelijk wordt weergegeven.
+
 ### Feedback, Vooruitgang & Volgende Week
 
 **Feedback**
