@@ -57,3 +57,10 @@ Ons onderzoek bestond uit de volgende vragen:
 |2|||||
 |3|||||
 |4|||||
+
+# StijlBlad
+
+<img width="1000" alt="Screenshot 2025-05-19 at 15 18 53" src="https://github.com/user-attachments/assets/6b6c0ef4-bd71-49cb-ad5d-4cd344c4ebb2" />
+
+
+
