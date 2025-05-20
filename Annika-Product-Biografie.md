@@ -1,6 +1,6 @@
 # Annika's Biografie
 
-## introductie
+> ## introductie
 - Team: BOKsers
 - Opdrachtgever: Ronald Merkuur
 - Minor: Web Design & Development
