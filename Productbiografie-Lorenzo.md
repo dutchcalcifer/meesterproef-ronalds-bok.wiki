@@ -21,10 +21,16 @@ Tegelijkertijd werken we ook individueel aan onze leerdoelen, het is natuurlijk 
 
 We begonnen deze week zoals je elk project begint, met het voorbeiden van de debrief die we morgen met Ronald hadden. Op een gegeven moment waren we klaar met de vragen en zijn we alvast gaan brainstormen zodat we die ideeën alvast konden voorleggen voor een extra feedback moment.
 
+
+### dinsdag
+
+Dinsdag begon met het gesprek met Ronald voor de briefing, de opdracht was eigenlijk vrij duidelijk in de presentatie, maar we hadden natuurlijk wat vragen voorbereid in onze [trello](https://trello.com/b/esrSPXy0/ronald-bok). De grootste inzichten uit de briefing waren dat Ronald een interface wilt die heel simpel begint, zoals bijvoorbeeld google. Ook zei hij dat het belangrijk was dat er conversatie was tussen de gebruiker en de interface, voordat er resultaten getoond worden. Hij zag een soort gesprek voor zich dat uiteindelijk maximaal vijf resultaten laat zien die lijken op een soort monopoly kaartjes, hier kan de gebruiker korte informatie vinden en als die er op klikt komt er nog meer informatie over het onderwerp met een link die je doorstuurt naar of een video of een andere pagina met meer informatie over het onderwerp.
+
+Na de briefing verduidelijkte voor ons een hoop waardoor we zo goed als meteen aan de slag konden met het bedenken van ideeën. Dante nam hier de leiding en die stelde voor dat we een standup gingen doen, daar kwamen een hoop ideeën uit. Ook hebben we nagedacht over wat nu precies de design challenge is en wat we willen bereiken aan het eind van deze vijf weken.
+
 <img src="https://i.imgur.com/da1ZLY2.jpeg" width="500">
 
 Een foto van de brainstorm sessie
 
 
-### dinsdag
-
+### 
