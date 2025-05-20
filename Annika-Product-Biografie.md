@@ -1,9 +1,10 @@
 # Annika's Biografie
+
+## introductie
 - Team: BOKsers
 - Opdrachtgever: Ronald Merkuur
 - Minor: Web Design & Development
 
-***
 Opdracht Meesterproef: 
 De opdracht wordt een centrale kennisbank wat bevat alle inhoud van de studie CMD, dus methoden, onderwerpen, (informatie) structuren en nog meer. De website is vooral bedoeld voor de CMD studenten en docenten. 
 
