@@ -128,4 +128,10 @@ Vrij snel daarna hadden we een werkende demo met zoekfunctionaliteit. Ook hebben
 
 ---
 
+<summary><h2>Week 2</h2></summary>
+
+### Onderzoek
+
+**Opdracht**
+
 <!-- hey! what are you snooping in my readme for :) -->
