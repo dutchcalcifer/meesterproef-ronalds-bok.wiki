@@ -108,20 +108,17 @@ Vrij snel daarna hadden we een werkende demo met zoekfunctionaliteit. Ook hebben
 **Feedback**
 
 - Een index toevoegen met een lijst met alle termen op een rij.
-- 
-- 
 
 **Vooruitgang**
 
 - Project opzet
 - Eerste brainstorm sessie
-- 
+- Fuzzy search
 
 **Volgende Week**
 
-- 
-- 
-- 
+- Vector zoeken implementeren
+- GPT API implementeren
 
 ### Bronnen & Hulp
 
