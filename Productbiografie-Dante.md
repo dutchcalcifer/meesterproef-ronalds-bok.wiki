@@ -129,10 +129,6 @@ Vrij snel daarna hadden we een werkende demo met zoekfunctionaliteit. Ook hebben
 
 ---
 
-Hier is een verbeterde versie van je tekst met correct taalgebruik, structuur en stijl:
-
----
-
 <h2>Week 2</h2>
 
 ### Onderzoek
@@ -163,5 +159,21 @@ Over het algemeen positief, mits de AI functioneel is en een verbetering biedt t
 * De AI moet daadwerkelijk een toevoeging zijn aan mijn workflow
 * Betere ondersteuning bij het begrijpen van vaktermen
 * Meer contextspecifieke uitleg gericht op CMD
+
+### Ontwikkeling
+
+Hier is een verbeterde versie van je tekst, met correct taalgebruik, helderheid en een meer professionele toon:
+
+### **OpenAI**
+
+Om te beginnen heb ik de OpenAI NPM-package gedownload en geïntegreerd in het bestaande project. Dit ging vrij soepel: aan het einde van maandag was het gelukt om via Postman eenvoudige POST-verzoeken te versturen en correcte responses te ontvangen van het model (o4-mini).
+
+Op dinsdag ben ik begonnen met een basisintegratie van de chatbot. Ik heb een aparte route en view opgezet, en de functionaliteiten van de AI in een eigen controller geplaatst. Het is me die dag ook gelukt om de AI te koppelen aan Fuse.js voor zoekfunctionaliteit. Hierdoor kon de chatbot informatie opzoeken in de database.
+
+Een belangrijk aandachtspunt was echter dat de AI zelf geen kennis had van de database. Hierdoor verzon (oftewel "hallucineerde") hij veel antwoorden, en waren de zoekopdrachten niet betrouwbaar. Na wat onderzoek ontdekte ik dat je voor relatief lage API-kosten een vector-index kunt maken van je database, zodat de AI gerichte context krijgt.
+
+Op woensdag ben ik hiermee aan de slag gegaan. Ik heb een script geschreven dat door de volledige database gaat en hier vectorrepresentaties van maakt. Vectors zijn in feite duizenden getallen die met elkaar vergeleken kunnen worden om gelijkaardige termen aan elkaar te koppelen. Door deze vector-database aan de AI te koppelen, beschikt hij nu over volledige kennis van onze database — en dit is bovendien veel goedkoper dan de volledige database-inhoud telkens aan de AI doorgeven.
+
+Op dit moment kan de AI door de hele database zoeken en eenvoudige uitleg geven over alle termen die daarin voorkomen.
 
 <!-- hey! what are you snooping in my readme for :) -->
