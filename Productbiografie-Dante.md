@@ -8,7 +8,7 @@ Wiki voor Meesterproef Dante Piekart
 
 ---
 
-<summary><h2>Week 1</h2></summary>
+<h2>Week 1</h2>
 
 ### Introductie
 
@@ -108,6 +108,7 @@ Vrij snel daarna hadden we een werkende demo met zoekfunctionaliteit. Ook hebben
 **Feedback**
 
 - Een index toevoegen met een lijst met alle termen op een rij.
+- Experimenteer met een chat bot AI.
 
 **Vooruitgang**
 
@@ -128,10 +129,39 @@ Vrij snel daarna hadden we een werkende demo met zoekfunctionaliteit. Ook hebben
 
 ---
 
-<summary><h2>Week 2</h2></summary>
+Hier is een verbeterde versie van je tekst met correct taalgebruik, structuur en stijl:
+
+---
+
+<h2>Week 2</h2>
 
 ### Onderzoek
 
-**Opdracht**
+**Chat-AI**
+
+Deze week wil ik mij richten op het ontwikkelen van een chatbot met AI-functionaliteit. Tijdens ons voortgangsgesprek afgelopen vrijdag gaf Ronald aan enthousiast te zijn over het idee van een CMD-chatbot die studenten helpt bij het vinden van relevante content.
+
+Ik heb onderzoek gedaan naar AI-oplossingen en ben uitgekomen bij de OpenAI API voor ChatGPT. Met deze API kan ik eenvoudig gebruikmaken van verschillende modellen van OpenAI. Daarnaast kan ik custom prompts instellen voor een persoonlijkere benadering, en de AI voorzien van data om specifieke context te bieden over de CMD Base.
+
+Om beter te begrijpen wat studenten nodig hebben, ben ik naar de derde verdieping van het TTH-gebouw gegaan om een aantal studenten te interviewen over hun wensen met betrekking tot een gepersonaliseerde CMD-chatbot. Hieronder de gestelde vragen en de gemiddelde antwoorden:
+
+**In welk jaar zit je?**
+Antwoorden varieerden van eerste- tot vierdejaars studenten.
+
+**Wat vind je van het idee van een CMD-AI?**
+Over het algemeen positief, mits de AI functioneel is en een verbetering biedt ten opzichte van de huidige ChatGPT.
+
+**Wat zou je normaal gesproken vragen aan ChatGPT bij het vak waar je nu mee bezig bent?**
+
+* Help me het vak beter begrijpen
+* Leg een term uit
+* Geef voorbeelden van een onderwerp
+* Enzovoort
+
+**Welke functies zou je willen zien in deze AI die ChatGPT nu niet biedt?**
+
+* De AI moet daadwerkelijk een toevoeging zijn aan mijn workflow
+* Betere ondersteuning bij het begrijpen van vaktermen
+* Meer contextspecifieke uitleg gericht op CMD
 
 <!-- hey! what are you snooping in my readme for :) -->
