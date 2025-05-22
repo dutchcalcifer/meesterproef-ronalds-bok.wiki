@@ -38,8 +38,18 @@ Een foto van de brainstorm sessie
 
 ## week 2 
 
-### dinsdag
+### woensdag
 
 ** code reviews feedback **
 
 Mijn code is heel weinig nog, maar wat ik heb ziet er goed uit en ik heb een goed plan. We moeten code conventies afspreken en handhaven.
+
+## donderdag
+
+** visual review feedback **
+
+We moeten meer doen
+
+betere taakverdeling
+
+idee goed uitwerken voor test en daarna itereren
