@@ -112,6 +112,8 @@ Snel daarna hadden we een demo met werkende zoekfunctionaliteit.
 * [[Weekly Nerd website](https://dutchcalcifer.github.io/weekly-nerd/)](https://dutchcalcifer.github.io/weekly-nerd/)
 * [[Trello Bord](https://trello.com/b/esrSPXy0/ronald-bok)](https://trello.com/b/esrSPXy0/ronald-bok)
 
+---
+
 <h2>Week 2</h2>
 
 ### Onderzoek
@@ -172,5 +174,57 @@ Momenteel kan de AI volledige database-zoekacties uitvoeren en duidelijke uitleg
 **Volgende Week**
 
 * Ronalds feedback verwerken en verdere verbeteringen aanbrengen.
+
+<h2>Week 3</h2>
+
+### Onderzoek
+
+**Projectaanpassing**
+
+Maandagochtend kwam Ronald naar ons toe met de feedback van vorige week. Hij was zeer tevreden met wat de AI al kon. Momenteel zijn er twee gebruikersflows in de AI geïmplementeerd:
+
+* Een simpele flow, waarbij gebruikers zoeken naar termen en doorgeleid worden naar de detailpagina.
+* Een geavanceerde flow, waarbij de AI gebruikers direct helpt door uitleg te geven op basis van vector-informatie.
+
+Hoewel Ronald aanvankelijk alleen de simpele flow wilde implementeren, raakte hij door de kwaliteit van de geavanceerde flow aan het twijfelen. Na het weekend besloot Ronald echter toch dat de AI géén directe uitleg moet geven. Dit betekende dat we terug naar de tekentafel moesten om het ontwerp en de flow opnieuw te bedenken.
+
+**Versie 2**
+
+Na een nieuwe brainstormsessie kwamen we op het volgende idee:
+
+* De Fuse.js-zoekbalk wordt verwijderd, omdat de AI-chatfunctie al voldoende zoekfunctionaliteit biedt.
+* De AI geeft geen directe uitleg meer, maar voegt bij twijfel automatisch filters toe aan de zoekopdracht, zodat gebruikers gerichtere resultaten krijgen.
+
+We behouden dus één AI-zoekbalk die zowel eenvoudige zoekacties uitvoert als geavanceerde filters toepast. Ronald is enthousiast over dit nieuwe idee. Vivanne en ik zijn direct begonnen met het koppelen van haar filters aan mijn AI-functionaliteit. Ondertussen zijn de front-end developers bezig met het aanpassen van het design en implementeren van de nieuwe interface.
+
+### Ontwikkeling
+
+**Integratie Filters en AI**
+
+Vivanne had vorige week al aan filters gewerkt, maar gebruikte geen framework en programmeerde direct in JavaScript. Hierdoor ontstonden er enkele technische problemen. Eind vorige week ontdekte ik dat Fuse.js ook filterfunctionaliteit ondersteunt. Dit heb ik met Vivanne gedeeld, waarna ze haar filter-controller opnieuw kon inrichten en verbeteren.
+
+Dankzij deze verbeteringen verliep het koppelen van de filters aan de AI soepel. Fuse.js werkt via URL-parameters, waardoor ik nauwelijks wijzigingen aan de AI hoefde te maken om ook filters via URL’s toe te passen. Aan het eind van dinsdag werkte het zoeken en filteren via de AI volledig. In de komende weken zullen we de AI verder optimaliseren.
+
+**Local Storage**
+
+Deze week wilde ik mij ook richten op het behouden van de chatgeschiedenis. Momenteel verdwijnt de chatgeschiedenis bij het herladen van de pagina of bij navigatie naar een detailpagina. Hoewel dit functioneel geen groot probleem vormt, is het vanuit visueel en toegankelijkheidsperspectief wenselijk om de chatgeschiedenis te bewaren.
+
+Ik heb hiervoor local storage geïmplementeerd in de browser. Er zijn dus geen cookies of logins nodig; de data wordt per browser opgeslagen. Een geavanceerdere oplossing met gebruikerslogins kan later eventueel worden overwogen, maar ligt momenteel buiten de scope van dit project.
+
+### Feedback, Vooruitgang & Volgende Week
+
+**Feedback**
+
+* Op dit moment nog geen feedback ontvangen.
+
+**Vooruitgang**
+
+* AI-functionaliteit verbeterd
+* AI gekoppeld aan Vivannes filters
+* Chatgeschiedenis opgeslagen via local storage
+
+**Volgende Week**
+
+* Ronalds verdere feedback afwachten en verwerken
 
 <!-- hey! what are you snooping in my readme for :) -->
