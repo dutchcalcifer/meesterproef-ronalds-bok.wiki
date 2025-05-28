@@ -160,6 +160,9 @@ Voor het genereren van deze vectors heb ik een script geschreven dat draait met 
 
 Momenteel kan de AI volledige database-zoekacties uitvoeren en duidelijke uitleg geven over alle termen in onze CMD Base.
 
+* Simpel gesprek met de AI
+<img src="https://i.imgur.com/s4teRZg.jpeg" width="500">
+
 ### Feedback, Vooruitgang & Volgende Week
 
 **Feedback**
