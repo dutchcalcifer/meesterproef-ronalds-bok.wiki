@@ -22,7 +22,7 @@ De website is bedoeld voor studenten, docenten en mogelijk ook andere CMD-opleid
 
 **Leerdoelen**
 
-Voorafgaand aan dit project moest elk teamlid drie persoonlijke leerdoelen formuleren. Mijn leerdoelen zijn gepubliceerd op mijn eigen [[Weekly Nerd-website](https://dutchcalcifer.github.io/weekly-nerd/)](https://dutchcalcifer.github.io/weekly-nerd/). Tijdens de Meesterproef blijf ik actief reflecteren op deze leerdoelen en werk ik eraan om hierin te groeien.
+Voorafgaand aan dit project moest elk teamlid drie persoonlijke leerdoelen formuleren. Mijn leerdoelen staan op mijn eigen [Weekly Nerd-website](https://dutchcalcifer.github.io/weekly-nerd/). Tijdens de Meesterproef blijf ik actief reflecteren op deze leerdoelen en werk ik eraan om hierin te groeien.
 
 ### Ontwerp
 
@@ -36,17 +36,21 @@ Na het gesprek hadden we een duidelijk beeld van de projectscope. Ronald reageer
 
 Hieronder enkele foto's van de brainstormsessie:
 
-* Vivanne en Lorenzo tijdens het brainstormen <img src="https://i.imgur.com/da1ZLY2.jpeg" width="500">
+* Vivanne en Lorenzo tijdens het brainstormen
+<img src="https://i.imgur.com/da1ZLY2.jpeg" width="500">
 
-* Resultaten van de Crazy 8-sessie <img src="https://i.imgur.com/wTaeSR9.jpeg" width="500">
+* Resultaten van de Crazy 8-sessie
+<img src="https://i.imgur.com/wTaeSR9.jpeg" width="500">
 
-* De design challenge gevisualiseerd <img src="https://i.imgur.com/D2vnscB.jpeg" width="500">
+* De design challenge gevisualiseerd
+<img src="https://i.imgur.com/D2vnscB.jpeg" width="500">
 
-* Vroege schets van het ontwerp <img src="https://i.imgur.com/GL9fgV6.jpeg" width="500">
+* Vroege schets van het ontwerp
+<img src="https://i.imgur.com/GL9fgV6.jpeg" width="500">
 
 **Eerste ontwerp**
 
-Voor ons eerste ontwerp combineren we een zoekbalk met een vragenlijst en/of een link naar een indexpagina. Dit biedt meerdere ingangen voor verschillende gebruikers, zodat iedereen makkelijk kan navigeren.
+Voor ons eerste ontwerp combineren we een zoekbalk met een vragenlijst. Dit biedt meerdere ingangen voor verschillende gebruikers, zodat iedereen makkelijk kan navigeren.
 
 **Interviews**
 
@@ -84,7 +88,7 @@ Ook implementeerde ik een zoekfunctie met **Fuse.js**, waarmee gebruikers eenvou
 
 * `getSearchResults` – Zoekt in de database op basis van een zoekquery
 
-Snel daarna hadden we een demo met werkende zoekfunctionaliteit en een overzichtelijke indexpagina waarop alle data zichtbaar is.
+Snel daarna hadden we een demo met werkende zoekfunctionaliteit.
 
 ### Feedback, Vooruitgang & Volgende Week
 
@@ -108,53 +112,65 @@ Snel daarna hadden we een demo met werkende zoekfunctionaliteit en een overzicht
 * [[Weekly Nerd website](https://dutchcalcifer.github.io/weekly-nerd/)](https://dutchcalcifer.github.io/weekly-nerd/)
 * [[Trello Bord](https://trello.com/b/esrSPXy0/ronald-bok)](https://trello.com/b/esrSPXy0/ronald-bok)
 
----
-
 <h2>Week 2</h2>
 
 ### Onderzoek
 
 **Chat-AI**
 
-Deze week wil ik mij richten op het ontwikkelen van een chatbot met AI-functionaliteit. Tijdens ons voortgangsgesprek afgelopen vrijdag gaf Ronald aan enthousiast te zijn over het idee van een CMD-chatbot die studenten helpt bij het vinden van relevante content.
+Deze week heb ik mij gericht op het ontwikkelen van een chatbot met AI-functionaliteit. Tijdens ons voortgangsgesprek van afgelopen vrijdag gaf Ronald aan enthousiast te zijn over het idee van een CMD-chatbot die studenten helpt om relevante content snel te vinden.
 
-Ik heb onderzoek gedaan naar AI-oplossingen en ben uitgekomen bij de OpenAI API voor ChatGPT. Met deze API kan ik eenvoudig gebruikmaken van verschillende modellen van OpenAI. Daarnaast kan ik custom prompts instellen voor een persoonlijkere benadering, en de AI voorzien van data om specifieke context te bieden over de CMD Base.
+Na onderzoek naar verschillende AI-oplossingen ben ik uitgekomen bij de OpenAI API (ChatGPT). Deze API biedt toegang tot diverse modellen van OpenAI en maakt het mogelijk om aangepaste prompts te gebruiken voor een persoonlijke aanpak. Daarnaast kan ik de AI voorzien van specifieke context over de CMD Base door deze te koppelen aan onze database.
 
-Om beter te begrijpen wat studenten nodig hebben, ben ik naar de derde verdieping van het TTH-gebouw gegaan om een aantal studenten te interviewen over hun wensen met betrekking tot een gepersonaliseerde CMD-chatbot. Hieronder de gestelde vragen en de gemiddelde antwoorden:
+Om beter inzicht te krijgen in de behoeften van studenten, heb ik een aantal interviews gehouden op de derde verdieping van het TTH-gebouw. De gestelde vragen en belangrijkste bevindingen waren:
 
-**In welk jaar zit je?**
+**In welk studiejaar zit je?**
 Antwoorden varieerden van eerste- tot vierdejaars studenten.
 
 **Wat vind je van het idee van een CMD-AI?**
-Over het algemeen positief, mits de AI functioneel is en een verbetering biedt ten opzichte van de huidige ChatGPT.
+Overwegend positief, mits de chatbot daadwerkelijk waarde toevoegt ten opzichte van ChatGPT.
 
-**Wat zou je normaal gesproken vragen aan ChatGPT bij het vak waar je nu mee bezig bent?**
+**Wat zou je normaal gesproken aan ChatGPT vragen bij het huidige vak?**
 
-* Help me het vak beter begrijpen
-* Leg een term uit
-* Geef voorbeelden van een onderwerp
-* Enzovoort
+* Hulp bij beter begrijpen van vakinhoud
+* Verklaringen van termen
+* Voorbeelden rondom specifieke onderwerpen
 
-**Welke functies zou je willen zien in deze AI die ChatGPT nu niet biedt?**
+**Welke functies zou je willen zien die ChatGPT niet biedt?**
 
-* De AI moet daadwerkelijk een toevoeging zijn aan mijn workflow
-* Betere ondersteuning bij het begrijpen van vaktermen
-* Meer contextspecifieke uitleg gericht op CMD
+* Betere ondersteuning in mijn workflow
+* Meer gerichte uitleg van CMD-specifieke termen
+* Diepere, contextuele uitleg specifiek afgestemd op CMD
 
 ### Ontwikkeling
 
-Hier is een verbeterde versie van je tekst, met correct taalgebruik, helderheid en een meer professionele toon:
+**OpenAI**
 
-### **OpenAI**
+Aan het begin van de week heb ik de OpenAI NPM-package geïnstalleerd en succesvol geïntegreerd in het bestaande project. Tegen het einde van maandag kon ik via Postman eenvoudige POST-verzoeken verzenden en correcte responses ontvangen van het gekozen model (o4-mini).
 
-Om te beginnen heb ik de OpenAI NPM-package gedownload en geïntegreerd in het bestaande project. Dit ging vrij soepel: aan het einde van maandag was het gelukt om via Postman eenvoudige POST-verzoeken te versturen en correcte responses te ontvangen van het model (o4-mini).
+Op dinsdag heb ik de basisintegratie voor de chatbot ontwikkeld door een aparte route en view aan te maken, met de AI-functionaliteiten gescheiden in een eigen controller. Ook heb ik de chatbot gekoppeld aan Fuse.js, waardoor deze informatie kan opzoeken in onze database.
 
-Op dinsdag ben ik begonnen met een basisintegratie van de chatbot. Ik heb een aparte route en view opgezet, en de functionaliteiten van de AI in een eigen controller geplaatst. Het is me die dag ook gelukt om de AI te koppelen aan Fuse.js voor zoekfunctionaliteit. Hierdoor kon de chatbot informatie opzoeken in de database.
+Een belangrijk aandachtspunt was dat de AI van zichzelf geen kennis heeft van onze database, waardoor het veel antwoorden verzon ("hallucinaties"). Om dit probleem op te lossen, heb ik uitgezocht hoe je tegen lage API-kosten een vector-index kunt maken voor gerichte contextverstrekking.
 
-Een belangrijk aandachtspunt was echter dat de AI zelf geen kennis had van de database. Hierdoor verzon (oftewel "hallucineerde") hij veel antwoorden, en waren de zoekopdrachten niet betrouwbaar. Na wat onderzoek ontdekte ik dat je voor relatief lage API-kosten een vector-index kunt maken van je database, zodat de AI gerichte context krijgt.
+Op woensdag heb ik een script geschreven dat alle database-items omzet in vectorrepresentaties. Deze vectors bestaan uit duizenden getallen waarmee vergelijkingen worden gemaakt om relevante termen te koppelen. Door deze vector-database aan de AI te verbinden, beschikt de AI nu over volledige en accurate kennis van onze database. Dit bespaart ook kosten omdat we niet telkens volledige database-inhoud naar de AI hoeven te sturen.
 
-Op woensdag ben ik hiermee aan de slag gegaan. Ik heb een script geschreven dat door de volledige database gaat en hier vectorrepresentaties van maakt. Vectors zijn in feite duizenden getallen die met elkaar vergeleken kunnen worden om gelijkaardige termen aan elkaar te koppelen. Door deze vector-database aan de AI te koppelen, beschikt hij nu over volledige kennis van onze database — en dit is bovendien veel goedkoper dan de volledige database-inhoud telkens aan de AI doorgeven.
+Voor het genereren van deze vectors heb ik een script geschreven dat draait met het commando `npm run predev`. Dit genereert de vectors en slaat ze op als JSON-bestanden binnen het project. Daarna kan het project gestart worden met `npm run dev`. Daarnaast heb ik een utils-script gemaakt om de vectors effectief te integreren met de GPT-controller.
 
-Op dit moment kan de AI door de hele database zoeken en eenvoudige uitleg geven over alle termen die daarin voorkomen.
+Momenteel kan de AI volledige database-zoekacties uitvoeren en duidelijke uitleg geven over alle termen in onze CMD Base.
+
+### Feedback, Vooruitgang & Volgende Week
+
+**Feedback**
+
+* Ronald is zeer tevreden met de AI-oplossing, maar heeft enkele verbeterpunten die hij volgende week met ons zal bespreken.
+
+**Vooruitgang**
+
+* Implementatie van vectors
+* Integratie van AI met CMD Base
+
+**Volgende Week**
+
+* Ronalds feedback verwerken en verdere verbeteringen aanbrengen.
 
 <!-- hey! what are you snooping in my readme for :) -->
