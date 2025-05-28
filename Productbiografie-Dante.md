@@ -14,118 +14,99 @@ Wiki voor Meesterproef Dante Piekart
 
 **Opdracht**
 
-Dit is de wiki van Dante voor de Meesterproef van de minor Web Design en Development. Mijn team en ik zijn geselecteerd om de opdracht van Ronald uit te voeren. De opdracht heet oorspronkelijk *Ronalds BOK*, maar ik noem het liever de *CMD Base*.
+Dit is de wiki van Dante voor de Meesterproef van de minor Web Design en Development. Mijn team en ik zijn geselecteerd om de opdracht van Ronald uit te voeren. De opdracht heet officieel *Ronalds BOK*, maar ik noem het project liever de *CMD Base*. Ons team heeft de definitieve projectnaam nog niet vastgesteld.
 
-De CMD Base wordt een centrale kennisbank over alles wat met CMD (Communication and Multimedia Design) te maken heeft. We verzamelen en structureren termen, vakken, onderwerpen en stromingen binnen het vakgebied.
+De CMD Base wordt een centrale kennisbank met informatie over alles wat met CMD (Communication and Multimedia Design) te maken heeft. We verzamelen en structureren onder andere termen, methodes en beroepstaken.
 
-De website is bedoeld voor studenten, docenten en mogelijk ook andere CMD-opleidingen. Bezoekers kunnen informatie vinden over diverse onderwerpen en krijgen bij elke pagina suggesties voor gerelateerde termen om verder te verkennen.
+De website is bedoeld voor studenten, docenten en mogelijk ook andere CMD-opleidingen. Bezoekers kunnen informatie vinden over diverse onderwerpen en ontvangen suggesties voor gerelateerde termen om verder te verkennen.
 
 **Leerdoelen**
 
-Voorafgaand aan dit project moest elk teamlid drie persoonlijke leerdoelen formuleren om tijdens de Meesterproef aan te werken. Deze leerdoelen zijn te vinden op ieders eigen *Weekly Nerd*-website.
-
-Mijn leerdoelen zijn te vinden op de volgende pagina:
-[Weekly Nerd website](https://dutchcalcifer.github.io/weekly-nerd/)
-
-Tijdens de Meesterproef blijf ik actief reflecteren op deze leerdoelen en werk ik eraan om hierin te groeien.
+Voorafgaand aan dit project moest elk teamlid drie persoonlijke leerdoelen formuleren. Mijn leerdoelen zijn gepubliceerd op mijn eigen [[Weekly Nerd-website](https://dutchcalcifer.github.io/weekly-nerd/)](https://dutchcalcifer.github.io/weekly-nerd/). Tijdens de Meesterproef blijf ik actief reflecteren op deze leerdoelen en werk ik eraan om hierin te groeien.
 
 ### Ontwerp
 
 **Brainstorming**
 
-Maandag kregen we de eerste briefing voor de Meesterproef. Die dag gebruikten we om vragen voor te bereiden voor het gesprek met de opdrachtgever op dinsdag. Tijdens dat eerste gesprek met Ronald ontvingen we de uitgebreide briefing over de CMD Base. We kregen de ruimte om vragen te stellen over het ontwerp en de technische kant van het project. Al onze vragen en inzichten zijn gedocumenteerd op ons Miro-bord.
+Op maandag ontvingen we de eerste briefing voor de Meesterproef. Deze dag besteedden we aan het voorbereiden van vragen voor het eerste gesprek met Ronald op dinsdag. Tijdens dit gesprek kregen we een uitgebreide briefing over de CMD Base en konden we vragen stellen over het ontwerp en de technische aspecten. Alle vragen en inzichten zijn gedocumenteerd op ons Trello-bord.
 
-In het gesprek met Ronald kregen we een goed beeld van de scope van het project. Zoals eerder genoemd in de introductie, bouwen we een uitgebreide database met alle informatie die relevant is voor CMD. Ronald reageerde enthousiast op ons idee om een Google-achtige zoekbalk te gebruiken als startpunt voor de gebruiker. Het doel is om gebruikers zo goed mogelijk te begeleiden, zodat ze uiteindelijk slechts één of een klein aantal relevante resultaten te zien krijgen. Vanuit daar kunnen ze doorklikken naar een detailpagina, waar ze ook gerelateerde termen kunnen verkennen.
+Na het gesprek hadden we een duidelijk beeld van de projectscope. Ronald reageerde enthousiast op ons idee om een Google-achtige zoekbalk als centraal punt te gebruiken, waarmee gebruikers snel en effectief relevante resultaten kunnen vinden. Vervolgens zijn we direct gaan brainstormen en formuleerden we onze design challenge:
 
-Na het gesprek zijn we direct gestart met brainstormen. We formuleerden de volgende design challenge:
-**"Door middel van conversatie met de gebruiker, helpen bij het vinden van zijn/haar beroepstaak of onderwerp."**
+**"Door middel van conversatie de gebruiker helpen bij het vinden van zijn/haar beroepstaak of onderwerp."**
 
-Hieronder een paar foto's van onze brainstormsessie:
+Hieronder enkele foto's van de brainstormsessie:
 
-<img src="https://i.imgur.com/da1ZLY2.jpeg" width="500">
+* Vivanne en Lorenzo tijdens het brainstormen <img src="https://i.imgur.com/da1ZLY2.jpeg" width="500">
 
-Vivanne en Lorenzo tijdens het brainstormen
+* Resultaten van de Crazy 8-sessie <img src="https://i.imgur.com/wTaeSR9.jpeg" width="500">
 
-<img src="https://i.imgur.com/wTaeSR9.jpeg" width="500">
+* De design challenge gevisualiseerd <img src="https://i.imgur.com/D2vnscB.jpeg" width="500">
 
-Resultaten van de Crazy 8-sessie
-
-<img src="https://i.imgur.com/D2vnscB.jpeg" width="500">
-
-De design challenge gevisualiseerd
-
-<img src="https://i.imgur.com/GL9fgV6.jpeg" width="500">
-
-Vroege schets van het ontwerp
+* Vroege schets van het ontwerp <img src="https://i.imgur.com/GL9fgV6.jpeg" width="500">
 
 **Eerste ontwerp**
 
-Voor het eerste ontwerp starten we met een zoekbalk, gecombineerd met een vragenlijst of een link naar een indexpagina. Zo bieden we verschillende ingangen voor verschillende typen gebruikers – er is voor ieder wat wils.
+Voor ons eerste ontwerp combineren we een zoekbalk met een vragenlijst en/of een link naar een indexpagina. Dit biedt meerdere ingangen voor verschillende gebruikers, zodat iedereen makkelijk kan navigeren.
 
 **Interviews**
 
-Op donderdag hebben we interviews afgenomen met studenten en docenten van de opleiding. De resultaten van dit onderzoek zijn terug te vinden in de productbiografie.
+Op donderdag hielden we interviews met studenten en docenten van de CMD-opleiding. De resultaten hiervan staan in de productbiografie. Over het algemeen zijn gebruikers positief over ons concept. Eerste- en tweedejaars studenten gaven aan voorkeur te hebben voor een vragenlijst, terwijl derde- en vierdejaars studenten en docenten liever snel zoeken naar specifieke onderwerpen.
 
 ### Ontwikkeling
 
 **Setup**
 
-Na de brainstormsessies hebben we een eenvoudige taakverdeling opgesteld. Mijn rol binnen dit project is voornamelijk gericht op de back-end. Ik ben verantwoordelijk voor het opzetten en onderhouden van de back-endfunctionaliteiten, zoals routing en controllers. Deze taak deel ik met Vivanne.
+Na de brainstorm hebben we een duidelijke taakverdeling opgesteld. Mijn rol richt zich voornamelijk op de back-end, zoals het opzetten van routing en controllers. Ik deel deze rol met Vivanne, die nog ervaring moet opdoen met back-endontwikkeling. Met mijn ervaring hoop ik haar hierbij te kunnen ondersteunen.
 
-We zijn begonnen met het opzetten van de basisstructuur van het project. Hiervoor gebruiken we Node.js in combinatie met de volgende packages:
+We begonnen met het opzetten van de projectstructuur, waarvoor we Node.js gebruiken met de volgende pakketten:
 
-* **Node.js** – Fundament van het project
-* **Express 5** – Voor het opzetten van de back-end
+* **Express 5** – Voor de server
 * **EJS** – Voor server-side templating
-* **Nodemon** – Voor automatisch herladen tijdens ontwikkeling
-* **express-ejs-layouts** – Voor ondersteuning van layouts in EJS
-* **Fuse.js** – Voor fuzzy zoekfunctionaliteit
-* **dotenv** – Voor beheer van omgevingsvariabelen
+* **Nodemon** – Automatisch herladen tijdens ontwikkeling
+* **express-ejs-layouts** – Ondersteuning van EJS-layouts
+* **Fuse.js** – Fuzzy zoekfunctionaliteit
+* **dotenv** – Omgevingsvariabelenbeheer
 
-Met deze tools hebben we een solide basis om op verder te bouwen. We hebben vervolgens de mappenstructuur ingericht en de eerste routing en EJS-bestanden aangemaakt, waaronder de `public` map voor CSS en client-side JavaScript.
+We hebben een duidelijke mappenstructuur ingericht en de eerste routing en EJS-bestanden gemaakt. Ook hebben we een `public`-map toegevoegd voor CSS en client-side JavaScript. Dit vormt voorlopig een stevige basis, later kunnen we pakketten toevoegen of verwijderen indien nodig.
 
 **API en Controllers**
 
-Kort na de start ontvingen we van Krijn (beheerder van de database) de API-link naar de Directus-database. In de weken die volgden gaat ons team, Krijn en Ronald samen werken om de database te optimaliseren op basis van onze wensen. Ronald wil het toevoegen en bewerken van informatie zo eenvoudig mogelijk maken – bij voorkeur via een Excel-bestand. Krijn geeft echter de voorkeur aan directe bewerking in Directus.
+Van Krijn ontvingen we de API-link naar de Directus-database. In komende weken optimaliseren we samen met Krijn en Ronald de database op basis van onze wensen. Ronald wil graag eenvoudige manieren om data toe te voegen en te bewerken (zoals via Excel), terwijl Krijn voorkeur geeft aan directe wijzigingen in Directus.
 
-Op vrijdag hebben we ons eerste reviewgesprek met Ronald, waarin we onze vragen, voortgang en suggesties gaan bespreken.
+Op vrijdag hadden we een eerste reviewgesprek met Ronald, waarin we voortgang, vragen en suggesties bespraken.
 
-Op dit moment hebben we een werkende API-koppeling met de database. Ik ben meteen aan de slag gegaan met het opzetten van de basis voor het ophalen en routeren van data. Hiervoor heb ik een API-controller geschreven met twee functies:
+Op dit moment is er een werkende API-verbinding opgezet. Ik schreef daarvoor een API-controller met twee functies:
 
 * `fetchApiData` – Haalt alle data op
-* `fetchItemById` – Haalt een specifiek item op aan de hand van een ID
+* `fetchItemById` – Haalt specifieke data op basis van ID
 
-Deze functies worden aangeroepen via de bijbehorende routes in Express.
+Ook implementeerde ik een zoekfunctie met **Fuse.js**, waarmee gebruikers eenvoudig informatie kunnen vinden, zelfs bij spelfouten of ontbrekende hoofdletters. Deze zoekfunctionaliteit kreeg een eigen controller:
 
-Een belangrijk onderdeel was het implementeren van een zoekfunctie binnen de database. Hiervoor heb ik **Fuse.js** gebruikt, een NPM-bibliotheek voor *fuzzy search*. Dit betekent dat gebruikers niet exact hoeven te typen – kleine spelfouten of ontbrekende hoofdletters worden vergeven. Dit is vooral belangrijk als we willen dat studenten de tool makkelijk en effectief kunnen gebruiken.
+* `getSearchResults` – Zoekt in de database op basis van een zoekquery
 
-Het handige aan Fuse.js is dat je zelf kunt bepalen op welke velden gezocht wordt – bijvoorbeeld op titels, beschrijvingen of andere datavelden.
-
-Vrij snel daarna hadden we een werkende demo met zoekfunctionaliteit. Ook hebben we een indexpagina toegevoegd waarop alle data overzichtelijk wordt weergegeven.
+Snel daarna hadden we een demo met werkende zoekfunctionaliteit en een overzichtelijke indexpagina waarop alle data zichtbaar is.
 
 ### Feedback, Vooruitgang & Volgende Week
 
 **Feedback**
 
-- Een index toevoegen met een lijst met alle termen op een rij.
-- Experimenteer met een chat bot AI.
+* Voeg een encyclopedische indexpagina toe met alle termen.
+* Experimenteer met AI-chatbot als alternatief voor de vragenlijst.
 
 **Vooruitgang**
 
-- Project opzet
-- Eerste brainstorm sessie
-- Fuzzy search
+* Projectopzet
+* Eerste brainstormsessie
+* Implementatie fuzzy search
 
 **Volgende Week**
 
-- Vector zoeken implementeren
-- GPT API implementeren
+* Implementatie GPT API
 
 ### Bronnen & Hulp
 
-- 
-- 
-- 
+* [[Weekly Nerd website](https://dutchcalcifer.github.io/weekly-nerd/)](https://dutchcalcifer.github.io/weekly-nerd/)
+* [[Trello Bord](https://trello.com/b/esrSPXy0/ronald-bok)](https://trello.com/b/esrSPXy0/ronald-bok)
 
 ---
 
