@@ -33,10 +33,50 @@ Na de briefing verduidelijkte voor ons een hoop waardoor we zo goed als meteen a
 Een foto van de brainstorm sessie
 
 
-### 
+### woensdag
+
+We zijn vandaag bezig geweest met het opzetten van onderzoek, we hebben wat vragen bedacht en we zijn gaan nadenken over de data en hoe we daarmee om willen gaan. Het is op dit moment in het proces totaal niet duidelijk wat onze visie is en hoe we het willen aanpakken, dus daar hebben we veel over gepraat.
+
+### donderdag
+
+Vandaag hebben we het onderzoek uitgevoerd, het uitvoeren van het onderzoek en het verwerken van de data en alles op een rijtje krijgen heeft ons eigenlijk de hele dag wel bezig gehouden.
+
+### vrijdag
+
+Deze dag hadden we ons feedback gesprek met onze opdrachtgever, Ronald. We hebben ons idee uitgelegd en hij klonk vrij enthousiast, ons idee is om aan de hand van de data een aantal meerkeuzevragen op te stellen om op die manier filters toe te passen op de data. Na een aantal vragen als de filters genoeg resultaten weg gehaald hebben en we onder de 5 resultaten zijn, stopt de conversatie en krijgt de gebruiker een aantal kaartjes te zien. Als het goed is zitten hier dan de resultaten in, de gebruiker kan door die kaarten heen kijken om te checken of dat zo is. Als het resultaat er niet tussen zit kan de gebruiker de filters die uit de vragen zijn toegepast aanpassen om op die manier alsnog op het juiste resultaat te komen. Dat is ook aan het begin al mogelijk voor gebruikers die wel weten wat ze zoeken. Hierdoor is het voor zowel ervaren studenten/docenten mogelijk om snel te zoeken wat ze nodig hebben of voor beginnende studenten om hulp te krijgen bij het zoeken naar informatie waar ze naar op zoek zijn. Ook kregen we het over het gebruik van een AI om de conversatie wat natuurlijker te maken, nadat Ronald dit voorstelde is Dante er naar gaan kijken.
 
 
 ## week 2 
+
+### maandag
+
+Na het weekend kwamen we weer met zijn allen bij elkaar om een planning te maken voor de komende week, ook hebben we de feedback van Rondald nog een keer besproken om het plan aan te pakken en het concept bij te draaien. De flow die we hebben blijft met het nieuwe concept redelijk hetzelfde, alleen hebben we in plaats van een conversatie met meerkeuzevragen een veel meer natuurlijke conversatie met een API van ChatGPT die toegang heeft tot alle data. Dit zou allemaal op een pagina komen, met hierin eigenlijk alle opties om te zoeken naar de juiste resultaten. Ook hebben we het vandaag over onze leerdoelen gehad met Sanne, in het kort kwam het erop neer dat het samenwerken goed ging, het experimenteren is nog niet aan de pas gekomen en deadlines halen ook nog niet.
+
+### dinsdag
+
+Om te experimenteren heb ik besloten om gebruik te maken van custom variables in CSS voor de kleur, ik wil een light/darkmode maken die werkt aan de hand van een checkbox input. Mijn idee is om de kleuren die we willen gebruiken allemaal in variables te zetten en vervolgens de light-dark() functie in css te gebruiken om met een input te switchen tussen deze kleuren, ik wil dat op deze manier doen:
+```
+:root {
+    /* colors */
+    --color-light: #fff;
+    --color-dark: #353535;
+
+    /* light-dark colors */
+    --color-main: light-dark(var(--color-light), var(--color-dark));
+    --color-secondary: light-dark(var(--color-dark), var(--color-light));
+
+    /* light/dark mode logic */
+    :has([value=theme]:checked) {
+        color-scheme: dark;
+    }
+
+    :has([value=theme]:not(:checked)) {
+        color-scheme: light;
+    }
+}
+```
+
+De code word dan aangestuurd door een `<input type="checkbox" value="theme">` wanneer deze uit staat gebruikt de css color-scheme: light, waardoor de variabele `--color-main` wit is en als de checkbox aan staat is het andersom.
 
 ### woensdag
 
@@ -53,3 +93,7 @@ We moeten meer doen
 betere taakverdeling
 
 idee goed uitwerken voor test en daarna itereren
+
+## week 3
+
+Deze week hebben we gekozen voor een split tussen de chat en het filter
