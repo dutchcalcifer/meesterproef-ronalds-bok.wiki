@@ -1,20 +1,21 @@
 # ✨ Productbiografie Vivanne Hoogendam
 
 ## 📅 Week 1 — Introductie en projectstart
+
 ### 🎬 Introductie
-- [Introductie van het project en doelen]
 
-### Onderzoek
-- [Onderzoek uitgevoerd in week 1]
 
-### Ontwerp
-- [Ontwerpaspecten besproken of uitgewerkt]
+### 🔍 Onderzoek
 
-### Voortgang
-- [Voortgang geboekt in week 1]
+
+### 🎨 Ontwerp
+
+
+### 🚀 Voortgang
+
 
 ### 🗣️ Feedback
-- [Feedback ontvangen en verwerkt]
+
 
 ---
 
