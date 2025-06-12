@@ -14,7 +14,7 @@ Wiki voor Meesterproef Dante Piekart
 
 **Opdracht**
 
-Dit is de wiki van Dante voor de Meesterproef van de minor Web Design en Development. Mijn team en ik zijn geselecteerd om de opdracht van Ronald uit te voeren. De opdracht heet officieel *Ronalds BOK*, maar ik noem het project liever de *CMD Base*. Ons team heeft de definitieve projectnaam nog niet vastgesteld.
+Dit is de wiki van Dante voor de Meesterproef van de minor Web Design en Development. Mijn team en ik zijn geselecteerd om de opdracht van Ronald uit te voeren. De opdracht heet officieel _Ronalds BOK_, maar ik noem het project liever de _CMD Base_. Ons team heeft de definitieve projectnaam nog niet vastgesteld.
 
 De CMD Base wordt een centrale kennisbank met informatie over alles wat met CMD (Communication and Multimedia Design) te maken heeft. We verzamelen en structureren onder andere termen, methodes en beroepstaken.
 
@@ -36,17 +36,17 @@ Na het gesprek hadden we een duidelijk beeld van de projectscope. Ronald reageer
 
 Hieronder enkele foto's van de brainstormsessie:
 
-* Vivanne en Lorenzo tijdens het brainstormen
-<img src="https://i.imgur.com/da1ZLY2.jpeg" width="500">
+- Vivanne en Lorenzo tijdens het brainstormen
+  <img src="https://i.imgur.com/da1ZLY2.jpeg" width="500">
 
-* Resultaten van de Crazy 8-sessie
-<img src="https://i.imgur.com/wTaeSR9.jpeg" width="500">
+- Resultaten van de Crazy 8-sessie
+  <img src="https://i.imgur.com/wTaeSR9.jpeg" width="500">
 
-* De design challenge gevisualiseerd
-<img src="https://i.imgur.com/D2vnscB.jpeg" width="500">
+- De design challenge gevisualiseerd
+  <img src="https://i.imgur.com/D2vnscB.jpeg" width="500">
 
-* Vroege schets van het ontwerp
-<img src="https://i.imgur.com/GL9fgV6.jpeg" width="500">
+- Vroege schets van het ontwerp
+  <img src="https://i.imgur.com/GL9fgV6.jpeg" width="500">
 
 **Eerste ontwerp**
 
@@ -64,12 +64,12 @@ Na de brainstorm hebben we een duidelijke taakverdeling opgesteld. Mijn rol rich
 
 We begonnen met het opzetten van de projectstructuur, waarvoor we Node.js gebruiken met de volgende pakketten:
 
-* **Express 5** – Voor de server
-* **EJS** – Voor server-side templating
-* **Nodemon** – Automatisch herladen tijdens ontwikkeling
-* **express-ejs-layouts** – Ondersteuning van EJS-layouts
-* **Fuse.js** – Fuzzy zoekfunctionaliteit
-* **dotenv** – Omgevingsvariabelenbeheer
+- **Express 5** – Voor de server
+- **EJS** – Voor server-side templating
+- **Nodemon** – Automatisch herladen tijdens ontwikkeling
+- **express-ejs-layouts** – Ondersteuning van EJS-layouts
+- **Fuse.js** – Fuzzy zoekfunctionaliteit
+- **dotenv** – Omgevingsvariabelenbeheer
 
 We hebben een duidelijke mappenstructuur ingericht en de eerste routing en EJS-bestanden gemaakt. Ook hebben we een `public`-map toegevoegd voor CSS en client-side JavaScript. Dit vormt voorlopig een stevige basis, later kunnen we pakketten toevoegen of verwijderen indien nodig.
 
@@ -81,12 +81,12 @@ Op vrijdag hadden we een eerste reviewgesprek met Ronald, waarin we voortgang, v
 
 Op dit moment is er een werkende API-verbinding opgezet. Ik schreef daarvoor een API-controller met twee functies:
 
-* `fetchApiData` – Haalt alle data op
-* `fetchItemById` – Haalt specifieke data op basis van ID
+- `fetchApiData` – Haalt alle data op
+- `fetchItemById` – Haalt specifieke data op basis van ID
 
 Ook implementeerde ik een zoekfunctie met **Fuse.js**, waarmee gebruikers eenvoudig informatie kunnen vinden, zelfs bij spelfouten of ontbrekende hoofdletters. Deze zoekfunctionaliteit kreeg een eigen controller:
 
-* `getSearchResults` – Zoekt in de database op basis van een zoekquery
+- `getSearchResults` – Zoekt in de database op basis van een zoekquery
 
 Snel daarna hadden we een demo met werkende zoekfunctionaliteit.
 
@@ -94,23 +94,23 @@ Snel daarna hadden we een demo met werkende zoekfunctionaliteit.
 
 **Feedback**
 
-* Voeg een encyclopedische indexpagina toe met alle termen.
-* Experimenteer met AI-chatbot als alternatief voor de vragenlijst.
+- Voeg een encyclopedische indexpagina toe met alle termen.
+- Experimenteer met AI-chatbot als alternatief voor de vragenlijst.
 
 **Vooruitgang**
 
-* Projectopzet
-* Eerste brainstormsessie
-* Implementatie fuzzy search
+- Projectopzet
+- Eerste brainstormsessie
+- Implementatie fuzzy search
 
 **Volgende Week**
 
-* Implementatie GPT API
+- Implementatie GPT API
 
 ### Bronnen & Hulp
 
-* [[Weekly Nerd website](https://dutchcalcifer.github.io/weekly-nerd/)](https://dutchcalcifer.github.io/weekly-nerd/)
-* [[Trello Bord](https://trello.com/b/esrSPXy0/ronald-bok)](https://trello.com/b/esrSPXy0/ronald-bok)
+- [[Weekly Nerd website](https://dutchcalcifer.github.io/weekly-nerd/)](https://dutchcalcifer.github.io/weekly-nerd/)
+- [[Trello Bord](https://trello.com/b/esrSPXy0/ronald-bok)](https://trello.com/b/esrSPXy0/ronald-bok)
 
 ---
 
@@ -134,15 +134,15 @@ Overwegend positief, mits de chatbot daadwerkelijk waarde toevoegt ten opzichte 
 
 **Wat zou je normaal gesproken aan ChatGPT vragen bij het huidige vak?**
 
-* Hulp bij beter begrijpen van vakinhoud
-* Verklaringen van termen
-* Voorbeelden rondom specifieke onderwerpen
+- Hulp bij beter begrijpen van vakinhoud
+- Verklaringen van termen
+- Voorbeelden rondom specifieke onderwerpen
 
 **Welke functies zou je willen zien die ChatGPT niet biedt?**
 
-* Betere ondersteuning in mijn workflow
-* Meer gerichte uitleg van CMD-specifieke termen
-* Diepere, contextuele uitleg specifiek afgestemd op CMD
+- Betere ondersteuning in mijn workflow
+- Meer gerichte uitleg van CMD-specifieke termen
+- Diepere, contextuele uitleg specifiek afgestemd op CMD
 
 ### Ontwikkeling
 
@@ -160,23 +160,23 @@ Voor het genereren van deze vectors heb ik een script geschreven dat draait met 
 
 Momenteel kan de AI volledige database-zoekacties uitvoeren en duidelijke uitleg geven over alle termen in onze CMD Base.
 
-* Simpel gesprek met de AI
-<img src="https://i.imgur.com/s4teRZg.jpeg" width="500">
+- Simpel gesprek met de AI
+  <img src="https://i.imgur.com/s4teRZg.jpeg" width="500">
 
 ### Feedback, Vooruitgang & Volgende Week
 
 **Feedback**
 
-* Ronald is zeer tevreden met de AI-oplossing, maar heeft enkele verbeterpunten die hij volgende week met ons zal bespreken.
+- Ronald is zeer tevreden met de AI-oplossing, maar heeft enkele verbeterpunten die hij volgende week met ons zal bespreken.
 
 **Vooruitgang**
 
-* Implementatie van vectors
-* Integratie van AI met CMD Base
+- Implementatie van vectors
+- Integratie van AI met CMD Base
 
 **Volgende Week**
 
-* Ronalds feedback verwerken en verdere verbeteringen aanbrengen.
+- Ronalds feedback verwerken en verdere verbeteringen aanbrengen.
 
 <h2>Week 3</h2>
 
@@ -186,8 +186,8 @@ Momenteel kan de AI volledige database-zoekacties uitvoeren en duidelijke uitleg
 
 Maandagochtend kwam Ronald naar ons toe met de feedback van vorige week. Hij was zeer tevreden met wat de AI al kon. Momenteel zijn er twee gebruikersflows in de AI geïmplementeerd:
 
-* Een simpele flow, waarbij gebruikers zoeken naar termen en doorgeleid worden naar de detailpagina.
-* Een geavanceerde flow, waarbij de AI gebruikers direct helpt door uitleg te geven op basis van vector-informatie.
+- Een simpele flow, waarbij gebruikers zoeken naar termen en doorgeleid worden naar de detailpagina.
+- Een geavanceerde flow, waarbij de AI gebruikers direct helpt door uitleg te geven op basis van vector-informatie.
 
 Hoewel Ronald aanvankelijk alleen de simpele flow wilde implementeren, raakte hij door de kwaliteit van de geavanceerde flow aan het twijfelen. Na het weekend besloot Ronald echter toch dat de AI géén directe uitleg moet geven. Dit betekende dat we terug naar de tekentafel moesten om het ontwerp en de flow opnieuw te bedenken.
 
@@ -195,8 +195,8 @@ Hoewel Ronald aanvankelijk alleen de simpele flow wilde implementeren, raakte hi
 
 Na een nieuwe brainstormsessie kwamen we op het volgende idee:
 
-* De Fuse.js-zoekbalk wordt verwijderd, omdat de AI-chatfunctie al voldoende zoekfunctionaliteit biedt.
-* De AI geeft geen directe uitleg meer, maar voegt bij twijfel automatisch filters toe aan de zoekopdracht, zodat gebruikers gerichtere resultaten krijgen.
+- De Fuse.js-zoekbalk wordt verwijderd, omdat de AI-chatfunctie al voldoende zoekfunctionaliteit biedt.
+- De AI geeft geen directe uitleg meer, maar voegt bij twijfel automatisch filters toe aan de zoekopdracht, zodat gebruikers gerichtere resultaten krijgen.
 
 We behouden dus één AI-zoekbalk die zowel eenvoudige zoekacties uitvoert als geavanceerde filters toepast. Ronald is enthousiast over dit nieuwe idee. Vivanne en ik zijn direct begonnen met het koppelen van haar filters aan mijn AI-functionaliteit. Ondertussen zijn de front-end developers bezig met het aanpassen van het design en implementeren van de nieuwe interface.
 
@@ -218,16 +218,30 @@ Ik heb hiervoor local storage geïmplementeerd in de browser. Er zijn dus geen c
 
 **Feedback**
 
-* Op dit moment nog geen feedback ontvangen.
+- Op dit moment nog geen feedback ontvangen.
 
 **Vooruitgang**
 
-* AI-functionaliteit verbeterd
-* AI gekoppeld aan Vivannes filters
-* Chatgeschiedenis opgeslagen via local storage
+- AI-functionaliteit verbeterd
+- AI gekoppeld aan Vivannes filters
+- Chatgeschiedenis opgeslagen via local storage
 
 **Volgende Week**
 
-* Ronalds verdere feedback afwachten en verwerken
+- Ronalds verdere feedback afwachten en verwerken
+
+<h2>Week 4</h2>
+
+### Onderzoek
+
+**Vooruitgang**
+
+We komen langzaam richting het einde van het project. Deze week wilde ik mij vooral focusen op het verfijnen van de AI.
+
+### Ontwikkeling
+
+**Local Storage**
+
+Een belangerijk punt van de ai is om 
 
 <!-- hey! what are you snooping in my readme for :) -->
