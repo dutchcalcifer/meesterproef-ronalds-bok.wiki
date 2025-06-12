@@ -43,6 +43,9 @@ De kleuren zijn opgedeeld in verschillende categorieen.
 Voor vrijdag wilden we een mockup maken om te testen met de studenten en te laten zien aan Ronald. Ik ben niet slim geweest en mijn code kwijt geraakt van de mockup, dus ik kan je helaas niet laten zien hoe het er uit zag. Dit is niet heel erg, want door het testen en het gesprek met Ronald moeten we het toch opnieuw doen. 
 
 
+# StijlBlad
+
+<img width="1000" alt="Screenshot 2025-05-19 at 15 18 53" src="https://github.com/user-attachments/assets/6b6c0ef4-bd71-49cb-ad5d-4cd344c4ebb2" />
 
 
 
