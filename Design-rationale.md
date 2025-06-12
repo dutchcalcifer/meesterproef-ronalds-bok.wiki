@@ -35,17 +35,16 @@ De afgelopen vijf weken hebben wij gewerkt aan een opdracht voor de studie CMD. 
 
 ## Toegankelijkheid
 
+We hebben zeker nagedacht over de toegankelijkheid. De focus lag met name op de focus-states, maar daarnaast heeft Annika ook een aria-label toegevoegd aan de filtersectie. Deze sectie vervult de rol van een knop, ook al is dit niet expliciet als zodanig gemarkeerd in de HTML.
+
+<img width="500" alt="Screenshot 2025-06-12 at 15 12 44" src="https://github.com/user-attachments/assets/8b4d2ae9-7b5a-4811-85b8-dfe1b426e601" />
+<img width="1000" alt="Screenshot 2025-06-12 at 15 13 14" src="https://github.com/user-attachments/assets/60a25657-0b3e-4472-b8f1-7226cf345109" />
+
+In eerste instantie was de 'Opslaan' knop bovenin de structuur van het list-item geplaatst. Hierdoor verscheen de knop vóór de tekst 'Lees meer over ""', wat de leesvolgorde minder logisch maakte. Hier is bewust op gelet en uiteindelijk is gekozen voor een positionering die de gebruikerservaring verbetert.
+
+Ook is het mobiel vriendelijk, met een goede responsive- layout. 
+
 ## Conclusie
-
-
-
-
-
-
-
-
-
-
 
 # week 1
 
