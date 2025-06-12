@@ -33,6 +33,108 @@ De afgelopen vijf weken hebben wij gewerkt aan een opdracht voor de studie CMD. 
 
 ## Technische architectuur & implementatie
 
+### Overzicht
+
+Het project is opgebouwd rond **Node.js**; alle extra functionaliteit wordt toegevoegd via NPM-packages.
+
+### Tech stack
+
+| Package                       | Rol in het project                                           |
+| ----------------------------- | ------------------------------------------------------------ |
+| **Node.js (v18 LTS)**         | Runtime / fundament van de applicatie                        |
+| **Express 5**                 | Routing, middleware en API-afhandeling                       |
+| **EJS + express-ejs-layouts** | Server-side templates en layout-beheer                       |
+| **Nodemon**                   | Hot-reload tijdens development                               |
+| **Fuse.js**                   | Fuzzy search op lokaal ingeladen datasets                    |
+| **compute-cosine-similarity** | Vergelijkt OpenAI-embeddings voor semantische zoekresultaten |
+| **openai**                    | Communicatie met de OpenAI-API (embeddings + chat)           |
+| **dotenv**                    | Beheer van lokale environment-variables en API-sleutels      |
+| **cookie-parser**             | Lezen/schrijven van cookies voor het opslaan van ‘kaarten’   |
+
+### Database
+
+De database wordt door **Ronald** en **Krijn** beheerd in Excel en periodiek geïmporteerd in **Directus**. De applicatie haalt deze data als JSON op.
+
+### Bestandsstructuur
+
+```text
+meesterproef-ronalds-bok/
+├── node_modules/            # externe packages
+├── public/                  # statische assets
+│   ├── css/
+│   ├── favicon/
+│   ├── fonts/
+│   ├── img/
+│   └── js/
+├── scripts/
+│   └── generate-vectors.js  # maakt embeddings + vectors.json
+├── src/
+│   ├── controllers/
+│   ├── data/
+│   │   ├── prompts.json
+│   │   └── vectors.json
+│   ├── routes/
+│   │   └── routes.js
+│   └── views/
+├── .env*                    # (niet gecommit) API-sleutels & config
+├── package.json
+├── README.md
+└── server.js                # startpunt van de Express-app
+```
+
+### Deployment
+
+#### 1. Clone De Repository
+
+```bash
+git clone https://github.com/dutchcalcifer/meesterproef-ronalds-bok.git
+cd meesterproef-ronalds-bok
+```
+
+#### 2. Installeer Dependencies
+
+```bash
+npm install
+```
+
+```bash
+npm update
+```
+
+#### 3. Configureer Environment Variables
+
+```bash
+cp .env.example .env
+```
+
+#### 4. Genereer Embeddings
+
+```bash
+npm run predev
+```
+
+#### 5. Start de App
+
+##### Development Mode (met auto-restart via nodemon)
+
+```bash
+npm run dev
+```
+
+##### Productie Mode
+
+```bash
+npm start
+```
+
+### OpenAI
+
+Voor de AI zijn er twee modelen die gebruikt kunnen worden.
+
+| Model                         | Gebruik                                                      |
+| ----------------------------- | ------------------------------------------------------------ |
+| **gpt-4o-mini**               | Goedkoper model voor testen en prototypen                    |
+| **gpt-4o**                    | Duurder model voor productie                                 |
 ## Toegankelijkheid
 
 We hebben zeker nagedacht over de toegankelijkheid. De focus lag met name op de focus-states, maar daarnaast heeft Annika ook een aria-label toegevoegd aan de filtersectie. Deze sectie vervult de rol van een knop, ook al is dit niet expliciet als zodanig gemarkeerd in de HTML.
