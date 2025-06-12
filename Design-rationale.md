@@ -14,6 +14,17 @@ De afgelopen vijf weken hebben wij gewerkt aan een opdracht voor de studie CMD. 
 
 ## Projectcontext
 
+Dit is een vak aan het einde van de minor web design en development, dit is een minor aan de HVA van de opleiding Communications and Multimedia Design. Het vak heet de meesterproef, dit is het laatste vak van de minor waarin we alle kennis die we hebben opgedaan gebruiken om met een groepje voor een opdrachtgever een project uit te voeren voor 5 weken.
+
+De design challenge voor de opdracht is: help de gebruiker door middel van conversatie en links met het vinden van de juiste data uit de kennisbank. Dit is eigenlijk te verdelen in een aantal simpele punten om succes op te meten:
+- Er moet conversatie plaats vinden tussen de gebruiker en de site
+- De gebruiker moet de juiste kennis vinden
+- Alle data moet aan elkaar verbonden zijn, net zoals wikipedia dat je veel door kunt klikken
+
+We hebben de gebruikers aan de hand van onderzoek verdeeld in twee groepen:
+1. Beginners - dit zijn vaak mensen uit het eerste en soms tweede jaar die nog niet zo goed weten welke data er is en welke categorieën er zijn om op te zoeken. Deze zullen meer gebruik maken van de conversatie en hebben extra hulp nodig met het sturen naar de juiste plek
+2. Experts - dit zijn studenten die al langer op de opleiding zitten en docenten. Vaak hebben die een goed idee wat ze zoeken en hebben die geen hulp nodig maar handige filters of een zoekbalk, de filters zijn er ook voor hun gemaakt en de zoekbalk is een soort van geïntegreerd in de AI.
+
 ## Onderzoek & Inzichten
 
 Na de eerste twee weken flink onderzoek te hebben gedaan, zijn we tot verschillende inzichten gekomen.
@@ -179,6 +190,18 @@ In eerste instantie was de 'Opslaan' knop bovenin de structuur van het list-item
 Ook is het mobiel vriendelijk, met een goede responsive- layout. 
 
 ## Conclusie
+
+Het project had zijn ups and downs, maar uiteindelijk hebben we een mooi resultaat neergezet waar zowel wij als de opdrachtgever blij mee zijn. We kunnen dus zeker zeggen dat het goed geslaagd is. Ook was het hele proces leerzaam, omdat we allemaal nog nooit met een opdrachtgever gewerkt hebben. Dat was aan het begin nog wel lastig, maar uiteindelijk zijn we tot een super mooi resultaat gekomen!
+
+Voor dit project is vijf eigenlijk best kort, ondanks dat we erg veel voor elkaar gekregen hebben zijn er natuurlijk ook dingen die we nog willen doen maar waar we geen tijd meer voor hadden en tijdens het eindgesprek met Ronald kwam er nog wat feedback. Hier is een kort overzicht:
+- Categorieën in de filters uitklapbaar maken, want uiteindelijk zijn er best veel filters
+- Kleurbolletjes die naar expertises verwijzen als links maken
+- Easter eggs
+- Als de chat dicht is en je stelt een vraag moet de chat automatisch openklappen
+- Meer animaties toevoegen
+- Darkmode
+- Code opschonen
+- Meer toegankelijkheid
 
 # week 1
 
