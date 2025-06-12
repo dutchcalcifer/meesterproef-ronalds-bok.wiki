@@ -22,9 +22,9 @@ De afgelopen vijf weken hebben wij gewerkt aan een opdracht voor de studie CMD. 
 
 <img width="1000" alt="Screenshot 2025-06-12 at 14 44 16" src="https://github.com/user-attachments/assets/94ed4a21-7e34-4ba2-87bf-0ef2678ff1f7" />
 
-<img height="500" alt="Screenshot 2025-06-12 at 14 58 12" src="https://github.com/user-attachments/assets/dc0e8601-b0cc-45e8-afc3-dc61776bcc86" />
+<img height="300" alt="Screenshot 2025-06-12 at 14 58 12" src="https://github.com/user-attachments/assets/dc0e8601-b0cc-45e8-afc3-dc61776bcc86" />
 
-<img height="500" alt="Screenshot 2025-06-12 at 14 56 49" src="https://github.com/user-attachments/assets/343f1e4e-412e-4387-964f-61109115c655" /> 
+<img height="300" alt="Screenshot 2025-06-12 at 14 56 49" src="https://github.com/user-attachments/assets/343f1e4e-412e-4387-964f-61109115c655" /> 
 
 
 
