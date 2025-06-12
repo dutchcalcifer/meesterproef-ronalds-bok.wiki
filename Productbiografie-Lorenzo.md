@@ -78,6 +78,8 @@ Om te experimenteren heb ik besloten om gebruik te maken van custom variables in
 
 De code word dan aangestuurd door een `<input type="checkbox" value="theme">` wanneer deze uit staat gebruikt de css color-scheme: light, waardoor de variabele `--color-main` wit is en als de checkbox aan staat is het andersom.
 
+Het gebruik van variabelen op deze manier heb ik een keer voorbij zien komen in een youtube video van 
+
 ### woensdag
 
 ** code reviews feedback **
