@@ -16,6 +16,38 @@ De afgelopen vijf weken hebben wij gewerkt aan een opdracht voor de studie CMD. 
 
 ## Onderzoek & Inzichten
 
+Na de eerste twee weken flink onderzoek te hebben gedaan, zijn we tot verschillende inzichten gekomen.
+
+Toen we de design challenge hadden vastgesteld, zijn we aan de slag gegaan met het genereren van ideeën voor ons eerste prototype. Hiervoor hebben we met het hele groepje de **Crazy 8-methode** toegepast.  
+Hieruit kwam een prototype voort waarin we werkten met een vaste vraagstelling. Dit zorgde ervoor dat de resultaten werden teruggebracht tot zo min mogelijk informatieve kaarten.  
+Daarna hebben we dit eerste prototype getest in de **Media Lounge**.
+
+### Onderzoeksvragen
+Ons onderzoek richtte zich op de volgende vragen:
+
+1. Op welke manier maak je onderscheid tussen de kennisniveaus binnen de opleiding?
+2. Bij hoeveel antwoorden is het niet meer nodig om aanvullende vragen te stellen en wil je liever meteen een overzicht zien?
+3. Is het belangrijk om terug te kunnen gaan naar eerdere vragen en antwoorden, bijvoorbeeld als je op het verkeerde concept uitkomt?
+4. Moet je álle resultaten kunnen zien, ook als het er bijvoorbeeld 50 zijn?
+
+### Doelgroepen
+
+Op basis hiervan kwamen we erachter dat we eigenlijk met twee doelgroepen te maken hebben.  
+
+- Aan de ene kant zijn er de meer ervaren **CMD’ers** die bekend zijn met de terminologie.  
+- Aan de andere kant heb je de **eerste- en tweedejaars studenten** die nog veel moeten leren. Deze groep heeft meer begeleiding nodig bij het vinden van de juiste termen en theorieën.
+
+**Docenten**, daarentegen, willen snel kunnen filteren. Zij kennen de termen al en willen vooral efficiënt kunnen zoeken en dingen toevoegen.
+
+### Flowchart
+
+Uiteindelijk zijn we op basis hiervan gekomen tot de volgende flowchart:
+
+<img width="981" alt="Scherm­afbeelding 2025-06-12 om 15 25 13" src="https://github.com/user-attachments/assets/f7bb262d-f1a5-4ab0-a959-917d018f491f" />
+
+We hebben hier in de basis naar gekeken, maar nadat het idee eenmaal stond, hebben we er verder niet veel meer aan aangepast. De flowchart diende vooral als hulpmiddel om op één lijn te zitten binnen het team.
+
+
 ## Visueel Ontwerp
 
 ### Stijlblad:
