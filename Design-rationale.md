@@ -90,9 +90,10 @@ Ons onderzoek bestond uit de volgende vragen:
 |3|||||
 |4|||||
 
-# StijlBlad
+# Stijlblad:
 
-<img width="1000" alt="Screenshot 2025-05-19 at 15 18 53" src="https://github.com/user-attachments/assets/6b6c0ef4-bd71-49cb-ad5d-4cd344c4ebb2" />
+<img width="1000" alt="Screenshot 2025-06-12 at 14 44 16" src="https://github.com/user-attachments/assets/94ed4a21-7e34-4ba2-87bf-0ef2678ff1f7" />
+
 
 
 
