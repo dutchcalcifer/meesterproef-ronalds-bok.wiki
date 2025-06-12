@@ -10,6 +10,8 @@ Design Rationale voor Meesterproef Ronalds BOK (KAI)
 
 ## Inleiding
 
+De afgelopen vijf weken hebben wij gewerkt aan een opdracht voor de studie CMD. We hebben een soort kennisbank ontwikkeld waarin KAI, een AI tool, studenten ondersteunt bij hun projecten. Studenten kunnen vragen stellen aan KAI, die vervolgens antwoord geeft en hen eventueel doorverwijst naar kaartjes met aanvullende informatie. Indien nodig worden zij verder geleid naar andere methodes, principes of zelfs externe bronnen buiten de KAI website. Op deze manier helpen wij studenten met hun projecten en beantwoorden we hun vragen die gerelateerd zijn aan de inhoud van CMD.
+
 ## Projectcontext
 
 ## Onderzoek & Inzichten
