@@ -58,6 +58,26 @@ Uiteindelijk zijn we op basis hiervan gekomen tot de volgende flowchart:
 
 We hebben hier in de basis naar gekeken, maar nadat het idee eenmaal stond, hebben we er verder niet veel meer aan aangepast. De flowchart diende vooral als hulpmiddel om op één lijn te zitten binnen het team.
 
+### Waarom een AI-gedreven zoekassistent en niet “alleen” een klassieke zoekbalk + vragenlijst?
+
+- **Semantische zoekkracht** – AI doorzoekt niet letterlijk dezelfde woorden, maar begrijpt de betekenis erachter. Daardoor vinden studenten én docenten ook resultaten met synoniemen of vakjargon dat ze nog niet kennen.
+
+- **Gesprekken in plaats van trefwoorden** – Gebruikers kunnen in normale taal vragen stellen (“Hoe pas ik een Crazy-8 toe?”) en vervolgvragen stellen. De AI onthoudt context, zodat je niet telkens vanaf het begin hoeft te zoeken.
+
+- **Ontdekking van verbanden** – Het model kan relaties leggen tussen termen, vakken en beroepstaken die in een traditionele index verborgen blijven. De database wordt zo niet alleen een archief, maar ook een inspiratie-netwerk.
+
+- **Minder onderhoud** – Bij een vragenlijst moet je elk antwoordpad handmatig bijwerken. Een generatieve AI past zich automatisch aan zodra de kennisbank groeit: minder handwerk, meer schaalbaarheid.
+
+- **Personalisatie & toegankelijkheid** – De AI kan antwoorden afstemmen op het kennisniveau van de vragensteller (eerstejaars vs. vierdejaars), en behulpzame voorbeelden of code-snippets genereren; een statische zoekbalk doet dat niet.
+
+- **Toekomstbestendig** – Door AI nu al te integreren, positioneren we Knowledge AI als een modern leerplatform dat meegroeit met nieuwe modellen, plug-ins en multimodale zoekvormen (beeld, code, spraak).
+
+---
+
+**Samengevat:**  
+Met AI transformeren we “zoeken” in een interactief leerproces dat rijker, sneller en intelligenter is dan een traditionele zoekbox met een vaste vragenlijst.
+
+
 
 ## Visueel Ontwerp
 
