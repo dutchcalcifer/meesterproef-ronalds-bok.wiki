@@ -14,17 +14,11 @@ Design Rationale voor Meesterproef Ronalds BOK (KAI)
 
 ## Onderzoek & Inzichten
 
-## Ontwerpprincipes & requirements
-
-## Conceptontwikkeling
-
 ## Visueel Ontwerp
 
 ## Technische architectuur & implementatie
 
 ## Toegankelijkheid
-
-## Evaluatie
 
 ## Conclusie
 
