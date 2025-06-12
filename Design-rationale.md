@@ -1,4 +1,42 @@
-Design rationale, Meesterproef, Ronalds BOK
+# KAI (Knowledge AI)
+
+Design Rationale voor Meesterproef Ronalds BOK (KAI)
+
+**Opdrachtgever:** Ronalds BOK - KAI (Knowledge AI)
+
+**Team:** BOKsers
+
+---
+
+## Inleiding
+
+## Projectcontext
+
+## Onderzoek & Inzichten
+
+## Ontwerpprincipes & requirements
+
+## Conceptontwikkeling
+
+## Visueel Ontwerp
+
+## Technische architectuur & implementatie
+
+## Toegankelijkheid
+
+## Evaluatie
+
+## Conclusie
+
+
+
+
+
+
+
+
+
+
 
 # week 1
 
