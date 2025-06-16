@@ -52,6 +52,8 @@ Deze dag hadden we ons feedback gesprek met onze opdrachtgever, Ronald. We hebbe
 
 Na het weekend kwamen we weer met zijn allen bij elkaar om een planning te maken voor de komende week, ook hebben we de feedback van Rondald nog een keer besproken om het plan aan te pakken en het concept bij te draaien. De flow die we hebben blijft met het nieuwe concept redelijk hetzelfde, alleen hebben we in plaats van een conversatie met meerkeuzevragen een veel meer natuurlijke conversatie met een API van ChatGPT die toegang heeft tot alle data. Dit zou allemaal op een pagina komen, met hierin eigenlijk alle opties om te zoeken naar de juiste resultaten. Ook hebben we het vandaag over onze leerdoelen gehad met Sanne, in het kort kwam het erop neer dat het samenwerken goed ging, het experimenteren is nog niet aan de pas gekomen en deadlines halen ook nog niet.
 
+Het plan is om twee versies uit te werken om te testen: een met een AI chatbot en een met vragen aan de hand van de filters die we handmatig instellen.
+
 ### dinsdag
 
 Om te experimenteren heb ik besloten om gebruik te maken van custom variables in CSS voor de kleur, ik wil een light/darkmode maken die werkt aan de hand van een checkbox input. Mijn idee is om de kleuren die we willen gebruiken allemaal in variables te zetten en vervolgens de light-dark() functie in css te gebruiken om met een input te switchen tussen deze kleuren, ik wil dat op deze manier doen:
@@ -82,6 +84,8 @@ Het gebruik van variabelen op deze manier heb ik een keer voorbij zien komen in 
 
 ### woensdag
 
+Woensdag bleek het toch wel erg lastig om twee versies uit te werken om mee te testen dus we hebben tijdens een overleg besloten om ons toch volledig te focussen op het AI idee
+
 ** code reviews feedback **
 
 Mijn code is heel weinig nog, maar wat ik heb ziet er goed uit en ik heb een goed plan. We moeten code conventies afspreken en handhaven.
@@ -98,4 +102,16 @@ idee goed uitwerken voor test en daarna itereren
 
 ## week 3
 
-Deze week hebben we gekozen voor een split tussen de chat en het filter
+Deze week hebben we gekozen voor een split tussen de chat en het filter voor het design hebben Annika en ik een taakverdeling gemaakt: Annika doet de kaartjes en het grid voor de kaartjes. De layout, chat en filters waren voor mij om op te lossen. Hieronder is een Me-Fi schets van hoe het er uiteindelijk uit moet komen te zien:
+
+<img width="819" alt="image" src="https://github.com/user-attachments/assets/6abcaf77-c47f-4bc4-80a7-be10dd5e2861" />
+
+Mijn plan voor de layout was als volgt: 
+
+<img width="890" alt="image" src="https://github.com/user-attachments/assets/7bf148a2-a3fd-47e1-bf94-05d0901da9cc" />
+
+Vervolgens heb ik in de dagen deze week ervoor gezorgd dat de layout klopt en dat de filter en chat open en dicht konden
+
+** openklappen van de chat ** Dit heb ik gedaan met een stukje JS, als je op de knop open chat klikt voegt de javascript een class="open" toe aan de section met de grid erop. Hierdoor kon ik de chat onder de filter verplaatsen wanneer die open staat en neemt zowel de chat als de filter de hele breedte in als ze open staan op mobile. De desktop versie was niet ingewikkeld om te maken met grid, omdat de layout hetzelfde bleef. 
+
+Aan het einde van de week toen Annika en ik gingen mergen ontstonden er natuurlijk een hoop conflicten, omdat we in hetzelfe bestand aan het werken waren. Dat heeft veel tijd gekost en achteraf hadden we veel beter twee CSS bestanden kunnen maken om zo een merge conflict te vermijden.
