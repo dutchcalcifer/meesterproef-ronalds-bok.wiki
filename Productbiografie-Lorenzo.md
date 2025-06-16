@@ -116,6 +116,7 @@ Vervolgens heb ik in de dagen deze week ervoor gezorgd dat de layout klopt en da
 
 Aan het einde van de week toen Annika en ik gingen mergen ontstonden er natuurlijk een hoop conflicten, omdat we in hetzelfe bestand aan het werken waren. Dat heeft veel tijd gekost en achteraf hadden we veel beter twee CSS bestanden kunnen maken om zo een merge conflict te vermijden.
 
+
 ## week 4
 
 Ik heb deze week code geschreven om de submit button weg te halen in de filters, in JS heb ik een eventlistener gemaakt voor alle inputs die kijkt of een input checked is en als dat zo is voegt die een p element toe boven doe zoekresultaten die laat zien welke filters er actief zijn.
