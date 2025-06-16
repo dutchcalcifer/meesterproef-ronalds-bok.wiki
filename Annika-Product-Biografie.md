@@ -151,7 +151,7 @@ Deze week was een halve week dus hadden we geen feedback gesprekken.
 
 
 ***
-## ⛵︎ WEEK 4
+## ☁︎ WEEK 4
 
 ### 🧠 Onderzoek
 -----
