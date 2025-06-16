@@ -115,3 +115,45 @@ Vervolgens heb ik in de dagen deze week ervoor gezorgd dat de layout klopt en da
 ** openklappen van de chat ** Dit heb ik gedaan met een stukje JS, als je op de knop open chat klikt voegt de javascript een class="open" toe aan de section met de grid erop. Hierdoor kon ik de chat onder de filter verplaatsen wanneer die open staat en neemt zowel de chat als de filter de hele breedte in als ze open staan op mobile. De desktop versie was niet ingewikkeld om te maken met grid, omdat de layout hetzelfde bleef. 
 
 Aan het einde van de week toen Annika en ik gingen mergen ontstonden er natuurlijk een hoop conflicten, omdat we in hetzelfe bestand aan het werken waren. Dat heeft veel tijd gekost en achteraf hadden we veel beter twee CSS bestanden kunnen maken om zo een merge conflict te vermijden.
+
+## week 4
+
+Ik heb deze week code geschreven om de submit button weg te halen in de filters, in JS heb ik een eventlistener gemaakt voor alle inputs die kijkt of een input checked is en als dat zo is voegt die een p element toe boven doe zoekresultaten die laat zien welke filters er actief zijn.
+
+** Feedback op code **
+
+Tijdens de code feedback deze week had ik het met Declan over het toepassen van de filters, ik had net hiervoor de code geschreven om de p elementen toe te voegen. Toen ik die liet zien kwam ik tot de conclusie dat ik ze niet uit kan zetten via het P element en dat elke keer als een filter word aangeklikt dat de pagina herlaad, waardoor de filters weer inklappen. Declan verwees me toen naar code die hij eerder heeft geschreven om lazy loading toe te voegen op de resultaten. De front-end haalt dan elke keer bij nieuwe filters de zoekresultaten op en vervangt die voor de oude resultaten. Ook stelde hij voor om twee formulieren te maken, zodat die automatisch aan gaan wanneer de URL filters bevat. Dit is de code die ik uiteindelijk samen met Declan heb gemaakt:
+
+```
+// Stap 1: Zoekformulieren updaten bij verandering
+document.querySelector('.searchFilter').addEventListener('change', (e) => {
+    const formState = new FormData(e.currentTarget)
+    const searchParams = (new URLSearchParams(formState)).toString()
+    const newUrl = window.location.pathname + '?' + searchParams
+    history.replaceState(null, '', newUrl)
+
+    fetch(newUrl)
+        .then(res => res.text())
+        .then(html => {
+            const parser = new DOMParser()
+            const doc = parser.parseFromString(html, 'text/html')
+
+            const resultsList = doc.querySelector('#resultsAndFilters')
+            document.querySelector('#resultsAndFilters').replaceWith(resultsList)
+        })
+})
+
+// Stap 2: Event delegation voor #activeFilters → checkbox deselectie in .searchFilter
+document.body.addEventListener('change', (e) => {
+    if (e.target.closest('#activeFilters')) {
+        const name = e.target.name
+        const value = e.target.value
+        const checkBox = document.querySelector(`.searchFilter [name="${name}"][value="${value}"]`)
+        if (checkBox) {
+            checkBox.checked = false
+            const event = new Event('change', { bubbles: true })
+            checkBox.dispatchEvent(event)
+        }
+    }
+})
+```
