@@ -320,7 +320,7 @@ Foto als video niet werkt:
 <img width="560" alt="Screenshot 2025-06-16 at 16 48 37" src="https://github.com/user-attachments/assets/363f093e-0af3-47f6-b1a7-a26f0aa7d323" />
 
 ***
-## ⛵︎ WEEK 5
+## ⚐ WEEK 5
 
 ### 🧠 Onderzoek
 Deze week is afronding en wilden focussen op het afmaken en de vormgeving nog mooier maken en animaties toevoegen.
