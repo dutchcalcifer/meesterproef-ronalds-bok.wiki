@@ -1,4 +1,4 @@
-## 📅 Week 1 - Project start
+> ## 📅 Week 1 - Project start
 
 ### 🎬 Introductie
 
@@ -102,7 +102,9 @@ Terwijl we wel nog aan het ontwerpen waren merkte ik dat we alsnog wat miscommun
 
 <img width="990" alt="Scherm­afbeelding 2025-06-16 om 11 39 12" src="https://github.com/user-attachments/assets/e2678404-0bb3-4d9e-85ad-dd54d60f322a" />
 
-### ⌨️ Voorbeeldcode
+### ⌨️ Code
+
+Als eerst heeft Dante mij laten zien hoe een professionele mappenstructuur eruit zou komen te zien voor ons project. Hij legde me uit hoe controllers werkte en hoe ik dat moest koppelen aan de routes.js. Ook legde hij me uit welke code waar terecht moest: Client of server side. 
 
 Ook had ik alvast voor het idee uitgedacht hoe deze vragenlijst gebaseerd op de antwoorden zou gaan werken in de achterkant. Hier kwamen de volgende json uit na wat tabellen te hebben gemaakt. Dit waren er heel veel, vanwege alle versies dus ik daarom een foto:
 
@@ -250,12 +252,104 @@ Op maandag zijn we gaan kijken wat de opties zouden worden voor de zoekbalk (gem
 Hoe we dit precies wilde doen was nog onduidelijk en wilde we nog wel met Ronald bespreken (ik weet niet precies meer hoe dit brainstormen nou ging), maar we wisten wel al zeker dat er in ieder geval filters moesten komen, en een AI chat. Daar zijn we ons dus deze week ook op gaan focussen. Ik ben met de backend aan de slag gegaan van de filters, terwijl Dante de AI taak op zich nam. 
 
 Brainstorm sessie:
+
 <img width="849" alt="Scherm­afbeelding 2025-06-16 om 14 01 45" src="https://github.com/user-attachments/assets/5f03f0b7-836e-4fa2-a3a6-ece3d64aa342" />
 
+Deze week heb ik meegeholpen aan het ME-FI design in XD. De inspiratie kwam in eerste instantie van de monopoly kaarten af, Ronald had aangegeven dit leuk te vinden. Na het design gemaakt te hebben had ik wel door dat er flink wat aan moest gebeuren maar dat het in ieder geval voor de opzet wel een goed begin zou zijn. We hadden ook in gedachte om misschien grote en kleine kaarten te maken en die dynamisch in te laden gebaseerd op de hoeveelheid info ze zouden bevatten. Denk aan je Iphone widgets. Op die manier wilde we in verschillende maten kaarten erin kunnen zetten (binnen een grid.)
+
+![Scherm­afbeelding 2025-06-16 om 14 55 04](https://github.com/user-attachments/assets/364ad6b5-6a05-442a-ab6c-bc93c76737f1)
 
 
 ### Voortgang
-- [Voortgang geboekt in week 2]
+
+Deze week ben ik aan de slag gegaan met de filters. Dit heb ik op een statische manier gedaan, door handmatig te gaan kijken wat er in de data stond.
+
+<img width="1720" alt="Scherm­afbeelding 2025-06-16 om 14 09 26" src="https://github.com/user-attachments/assets/7305b868-1543-4a7c-a2d6-a3b99979093f" />
+
+stukje ejs code:
+
+``
+<form method="GET" action="/overzicht">
+
+    <fieldset>
+        <legend>Soort</legend>
+        <label>
+            <input type="checkbox" name="soort" value="Principe" <%=(Array.isArray(query.soort) ?
+                query.soort.includes("Principe") : query.soort==="Principe" ) ? "checked" : "" %> />
+            Principe
+        </label>
+        <label>
+            <input type="checkbox" name="soort" value="Methode" <%=(Array.isArray(query.soort) ?
+                query.soort.includes("Methode") : query.soort==="Methode" ) ? "checked" : "" %> />
+            Methode
+        </label>
+    </fieldset>
+``
+
+Na de design- en code reviews bedacht ik me dat het waarschijnlijk beter zou zijn om de filters dynamisch in te laden. Omdat het project nog in ontwikkeling is en er steeds meer data bijkomt, is het op de lange termijn niet haalbaar om alle filters en labels statisch vast te leggen. Daarom ben ik donderdag en vrijdag hiermee aan de slag gegaan — en het is gelukt!
+
+Ik heb daarbij ook gewerkt aan mijn leerdoel: een nette en overzichtelijke code-structuur. Daarom heb ik de filter-controller losgekoppeld van de routes, iets wat ik in het begin nog niet had gedaan. Dante wees me hierop, en nu begrijp ik veel beter waarom het belangrijk is om die scheiding aan te houden en hoe dat het project overzichtelijker en makkelijker te onderhouden maakt.
+
+filter-controller.js:
+
+```javascript
+import { fetchApiData } from "./api-controller.js";
+
+// Extract unique values per field from dataset, for use in filters
+function extractFiltersFromData(data, fields) {
+  const filters = {};
+
+  fields.forEach((field) => {
+    const values = data
+      .map((item) => item[field])            // Get the field value
+      .filter(Boolean)                       // Remove null/undefined
+      .flatMap((value) => value.split("\n")) // Split multi-line values
+      .map((value) => value.trim())          // Trim whitespace
+      .filter(Boolean);                      // Remove any empty strings
+
+    // Use a Set to remove duplicates, then sort alphabetically
+    filters[field] = [...new Set(values)].sort();
+  });
+
+  return filters;
+}
+
+// Get a filter object with all relevant fields and their unique values
+export async function getFilters() {
+  const data = await fetchApiData();
+
+  const filterFields = [
+    "rel_jaar",
+    "rel_vak",
+    "rel_cmd_expertise",
+    "rel_beroepstaak",
+    "rel_vakgebied",
+    "soort",
+    "rel_thema",
+    "rel_competentie",
+    "rel_principe",
+    "rel_methode",
+    "meer_bij_personen"
+  ];
+
+  return extractFiltersFromData(data.data, filterFields);
+}
+
+// Convert query string values into an object with array values per field
+export function parseFiltersFromQuery(filterQuery) {
+  const filters = {};
+  for (const field in filterQuery) {
+    if (filterQuery[field]) {
+      // Ensure every filter value is treated as an array
+      filters[field] = Array.isArray(filterQuery[field]) 
+        ? filterQuery[field] 
+        : [filterQuery[field]];
+    }
+  }
+  return filters;
+}
+```
+ 
 
 ### 🗣️ Feedback
 - [Feedback ontvangen en verwerkt]
