@@ -143,7 +143,11 @@ document.querySelector('.searchFilter').addEventListener('change', (e) => {
             document.querySelector('#resultsAndFilters').replaceWith(resultsList)
         })
 })
+```
 
+Ik krijg van de server de resultaten binnen, plus een ingevoerd formulier met alle actieve filters waarvan ik alleen de actieve filters laat zien met CSS. De Eventlistener die luistert naar het fomulier om de data te updaten, staat nu uit voor het nieuwe formulier dat is toegevoegd. Hierdoor kun je de filters maar 1 keer uitzetten en als de data update werkt het niet meer, dat is natuurlijk niet fijn voor gebruikers. Daarom heb ik met chatGPT nagedacht over oplossingen en zijn we uiteindelijk samen op deze eventlistener op de body uitgekomen die nieuwe eventlisteners aanmaakt voor de toegevoegde checkboxen:
+
+```
 // Stap 2: Event delegation voor #activeFilters → checkbox deselectie in .searchFilter
 document.body.addEventListener('change', (e) => {
     if (e.target.closest('#activeFilters')) {
@@ -158,3 +162,16 @@ document.body.addEventListener('change', (e) => {
     }
 })
 ```
+
+** design feedback **
+
+Tijdens de design feedback heb ik niet echt feedback op het design gekregen, we hebben het vooral gehad over opdrachtgevers.
+
+Ook zijn we deze week weer gaan zitten denken over een nieuw design, omdat we van Ronald te horen kregen dat het toch niet precies was waar hij naar op zoek was. Uiteindelijk zijn we geëindigd op onderstaand design:
+
+<img width="879" alt="image" src="https://github.com/user-attachments/assets/a7c28efc-65c5-44c5-a775-28df5f9be677" />
+
+
+## week 5
+
+In de laatste week zijn we begonnen met het omzetten van het design
