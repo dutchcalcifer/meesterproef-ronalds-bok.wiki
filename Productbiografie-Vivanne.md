@@ -1,5 +1,3 @@
-> ## 📅 Week 1 - Project start
-
 ### 🎬 Introductie
 
 Voor de Meesterproef zijn Dante, Lorenzo, Annika en ikzelf geselecteerd om samen te werken aan de opdracht *Ronalds BOK*, ook wel bekend als **CMD Base**. Met dit project ontwikkelen we een kennisbank die draait om alles wat met CMD te maken heeft. De website is bedoeld voor studenten, docenten en mogelijk ook andere CMD-opleidingen.
@@ -23,6 +21,13 @@ Belangrijke uitgangspunten zijn:
 
 ---
 
+<details>
+<summary>📅 Week 1 - Project start</summary>
+
+
+<details>
+<summary>Voorbereiding</summary>
+
 ### 🔍 Voorbereiding
 
 Op maandag zijn we gestart met het brainstormen over het project en uitvogelen wat nou echt belangrijk is tijdens het project. Zo hebben we ook onze leerdoelen naast elkaar neergezet om te kijken wat een beetje de rollen zouden zijn. Hieruit kwam het volgende:
@@ -34,82 +39,80 @@ Op maandag zijn we gestart met het brainstormen over het project en uitvogelen w
 
 Vervolgens hebben we (ook door mijn leerdoelen: lees meer op mijn weekly nerd website) een Trello board aangemaakt met als eerste lijstje een vragenlijst die we konden gaan stellen aan Ronald, voor als hij dinsdag zou langskomen. 
 
-screenshot trello (lijst was scrollbaar dus we hadden meer vragen):
-
-<img width="296" alt="Scherm­afbeelding 2025-06-16 om 11 24 45" src="https://github.com/user-attachments/assets/0e111a04-e595-4d08-bdeb-4c00306443fc" />
+![Screenshot Trello](https://github.com/user-attachments/assets/0e111a04-e595-4d08-bdeb-4c00306443fc)
 
 Na het gesprek op dinsdag met Ronald kregen we een veel beter beeld van wat het project precies moest worden. Ons idee om een zoekfunctie als centraal onderdeel van de site te maken viel goed in de smaak. Dat gaf ons energie om direct verder te denken. We gingen aan de slag met brainstormen over de inhoud en vorm van de site. Daaruit kwam uiteindelijk onze design challenge voort.
 
-<img width="488" alt="Scherm­afbeelding 2025-06-16 om 11 34 31" src="https://github.com/user-attachments/assets/3170ee69-8713-4747-a6ac-589719a3f595" />
-
-![IMG_3468 normaal](https://github.com/user-attachments/assets/0c697f86-1b19-4b78-94a8-e7cac46ed466)
+![Design Challenge](https://github.com/user-attachments/assets/3170ee69-8713-4747-a6ac-589719a3f595)
 
 Hier de aantekeningen van de meeting:
 
-Meeting Ronald
-Dinsdag 13/05/25
+**Meeting Ronald**  
+_Dinsdag 13/05/25_  
 —————————————————————————————
 
-Doelgroep specificeren
-Wat wil deze persoon?
+- Doelgroep specificeren  
+- Wat wil deze persoon?  
+  - Beroepstaken -> belangrijk voor wanneer je bij een bedrijf werkt ivm taakverdeling  
+  - Beroepsproducten -> consumenten product. Komt voort uit beroepstaken  
+  - Beroepstaken worden verdeeld door een team  
 
-- Beroepstaken -> belangrijk voor wanneer je bij een bedrijf werkt ivm taakverdeling
-- Beroepsproducten -> consumenten product. Komt voor uit beroepstaken
-- Beroepstaken worden verdeeld door een team
+- Hoe zit het met de data indeling?  
+  - Kunnen we bij een beroepsproduct een beroepstaak definiëren?  
+  - Beroepstaken is een hele lange lijst: en zou toepasbaar kunnen zijn op elk product evt… omweg?  
 
-Hoe zit het met de data indeling?
-- Kunnen we bij een beroepsproduct een beroepstaak definiëren? 
-- Beroepstaken is een hele lange lijst: en zou toepasbaar kunnen zijn op elk product evt… omweg?
+- Geen lijst van dingen!  
+- Het moet een soort gesprek worden met het systeem het moment dat de optie lijst te lang is. -> conversatie!!  
+- Voorkomen dat de lange lijst van resultaten wordt gegeven…  
+- “DIT IS WAT JE ZOCHT”  
+- Overwhelming voorkomen  
+- Probeer veel opties uit te werken  
+- Cid heeft connecties bij directs -> eventueel droppen van cmd kaarten  
+- Testen met studenten! -> media lounge  
+- Geef de student een soort briefing/ scenario van wat ze moeten doen.. geef de opdracht en laat vervolgens hardop denken  
+- Aan cid vragen of we in contact kunnen komen met de Directus data (makkelijk over gooien van data)  
+- Omzetten van data dus  
+- Excel -> json  
 
-Geen lijst van dingen! 
+**Huisstijl**  
+- Monopoly huisstijl??  
+- Beetje kleuren van cmd misschien overnemen  
+- Kleur categorieën  
+- Vrij in  
+- Des te simpeler des te krachtiger  
 
-Het moet een soort gesprek worden met het systeem het moment dat de optie lijst te lang is. -> conversatie!!
-- Voorkomen dat de lange lijst van resultaten wordt gegeven… 
-- “DIT IS WAT JE ZOCHT”
-- Overwhelming voorkomen
+**Afspraak voor volgende week**  
+- Eerst vakgebied -> dan beroepstaak  
 
-- Probeer veel opties uit te werken
-- Cid heeft connecties bij directs -> eventueel droppen van cmd kaarten 
-- Testen met studenten! -> media lounge
-- Geef de student een soort briefing/ scenario van wat ze moeten doen.. geef de opdracht en laat vervolgens hardop denken
+</details>
 
-- Aan cid vragen of we in contact kunnen komen met de Directus data (makkelijk over gooien van data)
-- Omzetten van data dus
-- Excel -> json 
-
-Huisstijl 
-- Monopoly huisstijl??
-- Beetje kleuren van cmd misschien overnemen
-- Kleur categorieën
-- Vrij in 
-
-- Des te simpeler des te krachtiger
-
-Afspraak voor volgende week
-
-Eerst vakgebied -> dan beroepstaak 
-
+<details>
+<summary>Ontwerp</summary>
 
 ### 🎨 Ontwerp
 
 Met het eerste ontwerp bieden we zowel een zoekbalk als een vragenlijst aan, zodat elke gebruiker op een manier die bij hen past door de informatie kan navigeren.
 
-Zie de figma borden hieronder:
+![Figma Boards](https://github.com/user-attachments/assets/698fd6bd-b672-478e-bb4f-984cbd15e004)
 
-<img width="971" alt="Scherm­afbeelding 2025-06-16 om 11 37 59" src="https://github.com/user-attachments/assets/698fd6bd-b672-478e-bb4f-984cbd15e004" />
+Tijdens het ontwerpen merkte ik dat er toch wat miscommunicatie was over de flow van het project en hoe de logica van de schermen en achterkant in elkaar zou zitten. Daarom heb ik een eerste versie van een flowchart gemaakt om die logica te verduidelijken.
 
-Terwijl we wel nog aan het ontwerpen waren merkte ik dat we alsnog wat miscommunicatie hadden over de flow van het project en hoe de logica van de schermen en achterkant nou in elkaar zou zitten. Daarom heb ik (een eerste versie van) een flowchart gemaakt om die logica even op te lossen.
+![Flowchart](https://github.com/user-attachments/assets/e2678404-0bb3-4d9e-85ad-dd54d60f322a)
 
-<img width="990" alt="Scherm­afbeelding 2025-06-16 om 11 39 12" src="https://github.com/user-attachments/assets/e2678404-0bb3-4d9e-85ad-dd54d60f322a" />
+</details>
+
+<details>
+<summary>Code</summary>
 
 ### ⌨️ Code
 
-Als eerst heeft Dante mij laten zien hoe een professionele mappenstructuur eruit zou komen te zien voor ons project. Hij legde me uit hoe controllers werkte en hoe ik dat moest koppelen aan de routes.js. Ook legde hij me uit welke code waar terecht moest: Client of server side. 
+Dante liet mij zien hoe een professionele mappenstructuur eruit zou komen te zien voor ons project. Hij legde uit hoe controllers werken en hoe ik dat moest koppelen aan de `routes.js`. Ook legde hij uit welke code waar moest staan: client- of server-side.  
 
-Ook had ik alvast voor het idee uitgedacht hoe deze vragenlijst gebaseerd op de antwoorden zou gaan werken in de achterkant. Hier kwamen de volgende json uit na wat tabellen te hebben gemaakt. Dit waren er heel veel, vanwege alle versies dus ik daarom een foto:
+Ik had ook alvast een eerste idee uitgewerkt voor de vragenlijst die gebaseerd is op antwoorden in de backend. Hier kwamen de volgende JSON uit (afbeelding door grote hoeveelheid data):
 
-<img width="1312" alt="Scherm­afbeelding 2025-06-16 om 12 11 11" src="https://github.com/user-attachments/assets/f51e890c-0f27-4a93-88c3-f34ce0557933" />
+![JSON foto](https://github.com/user-attachments/assets/f51e890c-0f27-4a93-88c3-f34ce0557933)
 
+Hier een voorbeeld van de JSON structuur:
 
 ```json
 {
@@ -201,7 +204,9 @@ Ook had ik alvast voor het idee uitgedacht hoe deze vragenlijst gebaseerd op de 
 }
 ```
 
-
+</details>
+<details>
+<summary>Testen</summary>
 
 ### 🚀 Testen
 
@@ -230,6 +235,8 @@ Visual, Tech, Interaction -> denk aan de keuze semester opties! Globale manier v
  Ja, dit kan per situatie anders zijn. Niet teveel resultaten op het einde maar wel de mogelijkheid hebben om gerelateerde cards te zien zodat je kan uitkiezen welke methode voor jou misschien het beste is. Niet een directe opdracht: GEBRUIK DIT. Aka goed gefilterd.
 STEL TUSSEN 3-5 VRAGEN, DAAR ZOU HET UIT MOETEN KOMEN. Meer dan dat maakt het langdradig. 
 
+</details>
+
 ### 🗣️ Conclusie na meeting Ronald
 
 Ondanks al het werk wat we in de vragenlijst en de logica daarachter hebben gestopt wilde we toch nog even kijken of het mogelijk was om met AI richting op te gaan. Dante had hiervoor al wat onderzoek gedaan en vastgesteld dat het op een goedkope manier toch wel mogelijk zou zijn. Na het besproken te hebben met Ronald vond hij het een goed idee om allebei de groepjes een andere kant op te laten gaan en stuurde ons toen in de richting van AI. Zelf vonden we dit ook een goed idee om uit te werken. Zo zou die conversatie die Ronald zo belangrijk vond bij de start van het project heel erg aan bod komen, en zou zowel onze ervaren doelgroep als de minder ervaren doelgroep baat hebben aan het project. 
@@ -243,7 +250,10 @@ Backend:
 
 ---
 
-## 📅 Week 2 — Filters en API integratie
+</details>
+
+<details>
+<summary>📅 Week 2 — Filters en API integratie</summary>
 
 ### Ontwerp
 
@@ -350,41 +360,136 @@ export function parseFiltersFromQuery(filterQuery) {
 }
 ```
  
-
+<details>
+<summary>Feedback</summary>
 ### 🗣️ Feedback
-- [Feedback ontvangen en verwerkt]
 
----
+Hier kan je het niet zien omdat het al gefixt was, maar omdat de filters dynamisch werden ingeladen kwamen we erachter dat de data inconsistent was in de benaming. Tijdens de feedback met Ronald hebben we dit benoemd en heb ik samen met hem in de database gekeken naar de aanpassingen die gemaakt moesten worden. Verder was hij heel blij met het resultaat wat hier uit was gekomen en tevreden over de toekomstbestendige code.
 
-## 📅 Week 3 — wat heb ik hier gedaan geen idee
-### Onderzoek
-- [Onderzoek uitgevoerd in week 3]
+De AI was nog niet geoptimaliseerd, maar toonde wel veel voortgang en was al een stuk beter dan vorige week. Door de data die mist is hij nog wat vaag. Ook moet er echt nog wat gebeuren aan de UI van de website.
 
+![Scherm­afbeelding 2025-06-16 om 19 12 15](https://github.com/user-attachments/assets/df854f54-e3fa-4d68-9f73-d88066901db0)
+
+#### Voor volgende week:
+
+- Filters koppelen aan de AI CHAT samen met Dante.
+- Color classes in backend mee geven per expertise die wordt gebruikt in de data.
+- Termen doorlinken op detailpagina
+
+</details>
+
+</details>
+
+<details>
+
+<summary>📅 Week 3 — Backend functionaliteiten uitwerken</summary>
+
+<details>
+<summary>Code</summary>
+
+### Code
+
+Aan het begin van de week heb ik Dante een beetje geholpen met het koppelen van de ai chat aan de filters zodat de chat, wanneer de juiste termen zou hebben gevonden de juiste filters zou kunnen toepassen. Zo zou er doormiddel van conversatie een kaart worden getoond.
+
+Daarna heb ik een stuk code geschreven wat alle expertises die in de database voorkomen een class geven zodat die in de frontend gestijld kunnen worden. Sinds het onderzoek is het al duidelijk dat we op een visuele manier willen aangeven in welk "gedeelte" (en dus expertise) de theorie valt. Nu maakt mijn script automatisch een class aan, aangezien de database nog niet helemaal gevuld is op dit moment. Wanneer er later dus meer expertises worden toegevoegd hoeven ze dus alleen nog de css variabelen aan te passen naar die expertise. 
+
+Als laatst is het me gelukt om termen door te kunnen laten linken in de detailpagina, als een soort wikipedia. 
+
+details-controller.js:
+
+```js
+import { fetchItemById, fetchApiData } from "./api-controller.js";
+import { addExpertiseClassToItem } from "./class-controller.js";
+
+function escapeRegExp(string) {
+  return string.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function linkifyText(text, allItems, currentId) {
+  if (!text) return "";
+  allItems.forEach((otherItem) => {
+    const name = otherItem.naam;
+    if (!name) return;
+
+    if (otherItem.id === currentId) return;
+
+    const regex = new RegExp(`(${escapeRegExp(name)})`, "gi");
+    text = text.replace(regex, (match) => `<a href="/item/${otherItem.id}">${match}</a>`);
+  });
+  return text;
+}
+
+export async function getDetailData(id) {
+  let item = await fetchItemById(id);
+  item = addExpertiseClassToItem(item); // hoofditem class
+
+  const allItemsResponse = await fetchApiData();
+  const allItems = allItemsResponse.data;
+
+  // Velden om te linkify-en
+  const stringFieldsToLinkify = [
+    "rel_competentie",
+    "rel_thema",
+    "rel_principe",
+    "rel_jaar",
+    "rel_vak",
+    "rel_vakgebied",
+    "rel_cmd_expertise",
+    "meer_bij_personen",
+    "meer_bij_vak",
+    "toepassing",
+    "strekking",
+    "korte_beschrijving",
+    "ondertitel",
+    "soort",
+    "schrijver_of_bron"
+  ];
+}
+```
+
+
+</details>
+
+<details>
+<summary>Feedback</summary>
+
+### Feedbackgesprek
+
+De detailpagina was nog niet vormgegeven. Voor volgende week was dat wel een belangrijk punt. Daarnaast werkte de ai met statische reacties. Hier gaat Dante weer mee verder volgende week samen met het live zetten van de site.
+
+
+</details>
+
+
+
+
+</details>
+
+<details>
+<summary>📅 Week 4 — kldajfldajf</summary>
 ### Ontwerp
-- [Ontwerpaspecten besproken of uitgewerkt]
 
-### Voortgang
-- [Voortgang geboekt in week 3]
+Voor het ontwerp hadden Annika en ik besproken dat we echt nog wel wat moesten doen aan de UI. In de frontend werkte verschillende functionaliteiten al wel, maar was het nog niet echt een geheel. Maar ook in het design wat eerder was gemaakt miste het wel echt nog een "clean UI". Zo heb ik na wat ontwerpjes van Annika daarop doorontworpen en zijn we uitgekomen op het volgende design:
 
----
+![Scherm­afbeelding 2025-06-16 om 20 11 31](https://github.com/user-attachments/assets/6ca14981-e661-42a1-abc0-7fbf10ca57af)
 
-## 📅 Week 4 — kldajfldajf
-### 🎯 Afronding
-- [Samenvatting van de afrondingsfase]
+![Scherm­afbeelding 2025-06-16 om 20 11 59](https://github.com/user-attachments/assets/08ee1ad3-4b3b-4186-82f7-f5ee15004e00)
+
+![Scherm­afbeelding 2025-06-16 om 20 12 24](https://github.com/user-attachments/assets/c329960d-eec9-42e3-9b4c-bebb5a5ccfcb)
 
 ### Voortgang
 - [Voortgang geboekt in week 4]
 
 ### 🗣️ Feedback
 - [Feedback ontvangen en verwerkt]
+</details>
 
----
-
-## 📅 Week 5 — Afronding, evaluatie en toekomstideeën
+<details>
+<summary> 📅 Week 5 — Afronding, evaluatie en toekomstideeën</summary>
 ### Voortgang
 - [Voortgang geboekt in week 5]
 
 ### 🌱 Toekomstplannen
 - [Plannen voor doorontwikkeling of vervolgprojecten]
 
----
+</details>
