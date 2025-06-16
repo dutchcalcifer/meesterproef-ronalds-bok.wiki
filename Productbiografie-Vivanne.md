@@ -241,12 +241,18 @@ Backend:
 
 ---
 
-## 📅 Week 2 — Dynamische filters en API integratie
-### Onderzoek
-- [Onderzoek uitgevoerd in week 2]
+## 📅 Week 2 — Filters en API integratie
 
 ### Ontwerp
-- [Ontwerpaspecten besproken of uitgewerkt]
+
+Op maandag zijn we gaan kijken wat de opties zouden worden voor de zoekbalk (gemaakt door dante d.m.v fuzzy search in week 1), ai chat en de filter integratie. 
+
+Hoe we dit precies wilde doen was nog onduidelijk en wilde we nog wel met Ronald bespreken (ik weet niet precies meer hoe dit brainstormen nou ging), maar we wisten wel al zeker dat er in ieder geval filters moesten komen, en een AI chat. Daar zijn we ons dus deze week ook op gaan focussen. Ik ben met de backend aan de slag gegaan van de filters, terwijl Dante de AI taak op zich nam. 
+
+Brainstorm sessie:
+<img width="849" alt="Scherm­afbeelding 2025-06-16 om 14 01 45" src="https://github.com/user-attachments/assets/5f03f0b7-836e-4fa2-a3a6-ece3d64aa342" />
+
+
 
 ### Voortgang
 - [Voortgang geboekt in week 2]
@@ -256,7 +262,7 @@ Backend:
 
 ---
 
-## 📅 Week 3 — Label prettification en UX verbeteren
+## 📅 Week 3 — wat heb ik hier gedaan geen idee
 ### Onderzoek
 - [Onderzoek uitgevoerd in week 3]
 
@@ -268,7 +274,7 @@ Backend:
 
 ---
 
-## 📅 Week 4 — Afronding en testen
+## 📅 Week 4 — kldajfldajf
 ### 🎯 Afronding
 - [Samenvatting van de afrondingsfase]
 
@@ -280,7 +286,7 @@ Backend:
 
 ---
 
-## 📅 Week 5 — Evaluatie en toekomstplannen
+## 📅 Week 5 — Afronding, evaluatie en toekomstideeën
 ### Voortgang
 - [Voortgang geboekt in week 5]
 
