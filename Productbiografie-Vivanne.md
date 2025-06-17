@@ -455,37 +455,56 @@ export async function getDetailData(id) {
 
 ### Feedbackgesprek
 
-De detailpagina was nog niet vormgegeven. Voor volgende week was dat wel een belangrijk punt. Daarnaast werkte de ai met statische reacties. Hier gaat Dante weer mee verder volgende week samen met het live zetten van de site.
+De detailpagina was nog niet vormgegeven. Voor volgende week was dat wel een belangrijk punt. Daarnaast werkte de ai met statische reacties. Hier gaat Dante weer mee verder volgende week samen met het live zetten van de site. Lorenzo en Annika waren deze week bezig met of de kaartjes, chat ui of filters. Ronald heeft ons verteld dat we wel echt even een soort eindsprint moeten trekken. Hij was blij met hij zag, maar het was zeker nog niet af. De echte conversatie miste is deze versie nogal. 
 
+
+### Volgende Week
+
+- Lorenzo: Chat UI afmaken
+- Dante: Geen hardcoded responses laten geven
+- Annika: Button animatie + color class hover geven
+- Ik: Opslaan functie uitwerken
+
+- De detailpagina moet gestijld worden. Het ligt eraan wie er niks te doen heeft, die mag dat gaan doen. 
+
+Het ligt eraan hoe lang ik bezig ben met de opslaan functie, anders zou ik de frontend als ze het nodig hebben nog kunnen helpen door de detailpagina te maken. Het design is er al, dus daar hoeft niet meer over nagedacht te worden. Ook zou de detail samen met de backend nog wat probleempjes kunnen opleveren ivm de gerelateerde kaarten, waardoor ik toch al bezig ben met de pagina structuur in orde brengen. Misschien kan ik dan net zo goed ook de frontend ervan meepakken als dat nodig is. Lorenzo en Annika zijn nog druk bezig met de overzichtspagina op orde krijgen voor desktop als mobiel. 
 
 </details>
-
-
 
 
 </details>
 
 <details>
-<summary>📅 Week 4 — kldajfldajf</summary>
-### Ontwerp
-
-Voor het ontwerp hadden Annika en ik besproken dat we echt nog wel wat moesten doen aan de UI. In de frontend werkte verschillende functionaliteiten al wel, maar was het nog niet echt een geheel. Maar ook in het design wat eerder was gemaakt miste het wel echt nog een "clean UI". Zo heb ik na wat ontwerpjes van Annika daarop doorontworpen en zijn we uitgekomen op het volgende design:
-
-![Scherm­afbeelding 2025-06-16 om 20 11 31](https://github.com/user-attachments/assets/6ca14981-e661-42a1-abc0-7fbf10ca57af)
-
-![Scherm­afbeelding 2025-06-16 om 20 11 59](https://github.com/user-attachments/assets/08ee1ad3-4b3b-4186-82f7-f5ee15004e00)
-
-![Scherm­afbeelding 2025-06-16 om 20 12 24](https://github.com/user-attachments/assets/c329960d-eec9-42e3-9b4c-bebb5a5ccfcb)
+<summary>📅 Week 4 — Laatste lootjes</summary>
 
 ### Voortgang
-- [Voortgang geboekt in week 4]
 
-### 🗣️ Feedback
-- [Feedback ontvangen en verwerkt]
+Ik ben aan de slag gegaan met de opslaan functie/pagina. Ik wilde dit doen doormiddel van local storage op de client side. Dit was me gelukt, alleen had ik het in eerste instantie niet op de juiste manier gedaan. Dit had ik aan het begin van de. week alleen nog niet door.
+
+Toen ben ik doorgegaan met het helpen van de frontend. De detailpagina moest nog gestijld worden, en vond het eigenlijk wel een fijne afwisseling van alle backend om daarmee aan de slag te gaan. Uit automatische was ik alleen bezig met pixel waarden. Hier heeft Annika me wel gauw op gewezen. Daarnaast was het inderdaad zoals voorspeld nog wat moeilijk met de gerelateerde beroepstaken en methodes. Deze had ik in de backend niet juist meegegeven en gerenderd op de pagina waardoor hij het nog niet deed. Ik heb de beroepstaken en methodes in de detail-controller in de detail-controller.js nog omgezet naar arrays, de juiste color class weer meegegeven en een default blok class meegegeven als er geen item bij gevonden kon worden. Soms staat er namelijk in het gerelateerde beroepstaak veld wel een beroepstaak, maar is daar nog geen kaart van. Die moeten als het goed is wel allemaal worden toegevoegd. Daarom voor nu de fallback optie, wat een soort lege kaart is. Dan kan Ronald eventueel ook visueel nog zien welke beroepstaken nog een kaart moeten krijgen of welke niet hetzelfde in de data staan. 
+
+<img width="1145" alt="Scherm­afbeelding 2025-06-17 om 08 12 18" src="https://github.com/user-attachments/assets/71b527c1-3476-45b8-8620-19c7a2ed7b7d" />
+
+De detailpagina heb ik ook nog responsive gemaakt natuurlijk:
+
+<img width="420" alt="Scherm­afbeelding 2025-06-17 om 08 13 35" src="https://github.com/user-attachments/assets/2ea8e115-287c-4ab2-ac9d-866f078b83e1" />
+
+
+Aan het eind van de week had Lorenzo me gewezen op de opgeslagen items die in de url kwamen te staan. Terwijl het eigenlijk gewoon /saved moest zijn waarna hij uit de local-storage een array haalt van items en die inlaadt. In de url kwamen alle opgeslagen items te staan. Ik snapte niet helemaal wat dit precies betekende, dus is Lorenzo me komen helpen. Ik was zelf de draad een beetje kwijt met alle mogelijkheden in de logica achter de code. 
+
+Lorenzo is naar Declan gestapt om advies te vragen, en kwam toen terug met het idee om de opgeslagen items in cookies te stoppen. Dit hebben we samen uitgewerkt (vooral Lorenzo).
+
+<img width="1678" alt="Scherm­afbeelding 2025-06-17 om 08 14 09" src="https://github.com/user-attachments/assets/efe0ca4e-640e-4d43-975a-4191bd405029" />
+
+### 🗣️ Eindpresentatie en feedback
+
+Omdat een van mijn leerdoelen presenteren was, heb ik de hele presentatie alleen gedaan. Iets wat ik tijdens mijn vorige minor echt niet durfde. Toen klapte ik altijd dicht en verschuilde ik als het ware achter Sybren zijn presentatie skills. Ik had me de dag van te voren heel goed en lang voorbereid door hardop tegen mezelf te praten en het hele verhaal meerdere keren opnieuw te houden. Toen ik echter vooraan stond en naast Ronald ook nog het andere groepje kwam kijken naar de presentatie klapte ik dicht en kon ik mijn hele verhaal niet meer terughalen. 
+Ik kon nog wel een soort verhaal houden en volgens Annika en Lorenzo was er niks van te merken, maar zelf wist ik natuurlijk dat het niet net zo goed ging als de dag ervoor en ik eigenlijk de hele presentatie chaos in m'n hoofd had.
+
 </details>
 
 <details>
-<summary> 📅 Week 5 — Afronding, evaluatie en toekomstideeën</summary>
+<summary>🌱 Toekomstplannen</summary>
 ### Voortgang
 - [Voortgang geboekt in week 5]
 
