@@ -202,3 +202,25 @@ Het samenwerken van de groep ging op zich best soepel. We hebben aan het begin v
 
 De meesterproef is super leerzaam geweest. Ik heb veel geleerd over werken met opdrachtgevers en dat dat in de praktijk nooit erg soepel werkt. We hebben een hele leuke case gekregen, wel was er veel tijd nodig om de data te begrijpen, maar toen het kwartje eenmaal viel kwam het allemaal heel mooi samen en ik ben super trots op het eindresultaat. Ook vind ik dat de begeleiding van de docenten goed geregeld is: we kregen voor het grootste deel van het project vrijheid en af en toe was er tijd voor vragen als we die hadden en een keer in de week kregen we van Sanne hulp om hoe we het beste met Ronald om konden gaan en hoe we langs andere problemen konden komen. Het proces was heel leerzaam en terwijl we zo veel nieuwe dingen aan het leren en proberen waren hebben we ook een heel mooi eindresultaat bereikt en daar ben ik super trots op.
 
+### leerdoelen reflectie
+
+Samenwerken
+
+Ik vind dat het samenwerken goed is gegaan, ik ben wanneer ik even niets te doen had vaak naar iemand uit het groepje gegaan om te kijken waar ze me bezig waren en als ik merkte dat iemand ergens moeite mee had heb ik ze geholpen met het probleem. Hierboven heb ik een voorbeeld genoemd met Vivanne met het opslaan, maar ik heb bijvoorbeeld ook Annika geholpen met het begrijpen van subgrid. Op dit leerdoel vind ik dat ik zeker vooruit ben gegaan en ik ben trots op dat het me gelukt is.
+
+
+Punctualiteit
+
+Ik denk dat dit het leerdoel is waar ik het minste in vooruit ben gegaan. Ik heb vanaf het moment dat we echt designs gingen uitwerken in grote lijnen deadlines gezet, maar vaak voordat ik iets af kon maken veranderde het plan weer, waardoor ik iets anders kon doen. Ik denk dat ik in totaal twee keer een deadline gehaald heb, ik had achteraf kleinere deadlines moeten zetten of dingen voor aan het einde van de dag moeten bedenken. Soms deed ik dat ook, maar ik heb dat niet echt bijgehouden.
+
+
+Experimenteren
+
+Ik heb een aantal nieuwe dingen gedaan die ik nooit eerder heb gedaan:
+
+1. light-dark functie in css
+2. subgrid functie in css
+3. lazy loading
+4. cookies gebruiken
+
+Dit is niet een super grote lijst, omdat we eigenlijk pas de laatste week ver genoeg waren om te experimenteren met nieuwe dingen. Achteraf vind ik het zonde, maar ik realiseerde me wel in de laatste week dat ik gelukkig altijd nog nieuwe dingen kan proberen in mijn vrije tijd.
