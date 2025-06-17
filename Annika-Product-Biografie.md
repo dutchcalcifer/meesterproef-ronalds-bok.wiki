@@ -166,7 +166,8 @@ Toen ben ik meteen de nieuwe kaartjes gaan maken.
 
 <img width="800" alt="Screenshot 2025-06-16 at 16 19 53" src="https://github.com/user-attachments/assets/8978cf34-908b-4374-aaca-0e8585a3afee" />
 
-```display: -webkit-box;
+```
+display: -webkit-box;
           -webkit-line-clamp: 4;
           -webkit-box-orient: vertical;
           overflow: hidden;
@@ -259,11 +260,13 @@ Cyd over techniek:
 
 Dus ik ben meteen gaan onderzoeken hoe subgrid werkt.
 
-```display: grid;
-      position: relative;
-      grid-row: span 5;
-      grid-template-columns: subgrid;
-      grid-template-rows: subgrid;
+```
+display: grid;
+  position: relative;
+  grid-row: span 5;
+  grid-template-columns: subgrid;
+  grid-template-rows: subgrid;
+  row-gap: 0;
 ```
 In eerste instantie behandelt ```subgrid``` alle elementen alsof ze in één enkele rij staan, omdat er geen rijen zijn gedefinieerd. Door ```grid-row: span 5``` toe te passen, geef je expliciet aan dat het element zich over vijf rijen moet uitstrekken. Hierdoor worden de individuele li-items even hoog en ontstaat er een visueel consistente verdeling.
 
