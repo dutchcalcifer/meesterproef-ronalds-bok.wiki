@@ -174,4 +174,31 @@ Ook zijn we deze week weer gaan zitten denken over een nieuw design, omdat we va
 
 ## week 5
 
-In de laatste week zijn we begonnen met het omzetten van het design
+In de laatste week ben ik begonnen met het ombouwen van de layout naar het nieuwe design, ik vond de nieuwe grid layout lastig dus ben naar Cyd gegaan voor hulp met de grid. Uiteindelijk kwamen we eruit met zn tweeën hoe ik zonder het aanpassen van de volgorde in HTML een grid kon gebruiken dat werkte op mobile en desktop. Het klinkt misschien niet zo bijzonder maar dit heeft mijn ogen geopend, want ik zou normaal JS gebruiken om zo'n probleem op te lossen en dit is een veel nettere oplossing vind ik.
+
+Ook ben ik bezig geweest met het ster icoontje bij de chat, die staat namelijk buiten het parentElement die een overflow hidden heeft wanneer de chat dicht is, waardoor het icoontje half werd afgesneden. Ik dacht dat dit niet op te lossen was maar blijkbaar kun je gewoon `overflow: visible;` doen op het icoon en dan kan die erbuiten staan. Dit is ook een soort openbaring geweest die mijn leven een stuk makkelijker heeft gemaakt. 
+
+Op de laatste dag voor de oplevering heb ik Vivanne geholpen met het opslaan van de kaartjes, ik zat rond te kijken op de site en toen viel het me op dat we opgeslagen id's in localStorage opslaan en die vervolgens in de link plakken, bijvoorbeeld zo: /saved?ids=13,35,132/. Ik vond dat een lelijke oplossing om dat te doen. Ik ben toen naar Declan gegaan om te vragen of hij het met me eens was, want ik wilde niet onnodig tijd verspillen zo laat in het project en hij zei dat het inderdaad beter via cookies kon. Toen heb ik samen met Vivanne de nieuwe code geschreven, zodat ze begreep wat er gebeurde en misschien iets kon leren van de manier hoe ik zo'n probleem oplos. Uiteindelijk was de oplossing simpel:
+
+1. check met een Eventlisener op de opslaan knop of een item al opgeslagen is
+2. haal het id dan of in of uit de array, afhankelijk van of die er al in stond
+3. in de backend halen we de data uit de cookies en laden we de juiste kaarten in
+
+Als laatste heb ik het `details` element wat de filters bevatte vervangen door een div met een checkbox om op die manier een animatie toe te voegen aan het openen en dichtgaan van de filters, ik heb meerdere keren geprobeerd om het met een details element te doen, maar dat is zo goed als onmogelijk en dit was een makkelijke oplossing. Ik ben niet helemaal tevreden over deze keuze, omdat ik niet het beste HTML element heb gebruikt, maar ik denk dat het voor visueel wel veel beter is dat er een mooie animatie op de filter zit.
+
+
+## reflectie
+
+Ik ben super tevreden over de hele meesterproef, het begon allemaal wat stroefjes met Ronald en het begrijpen van de case. Toen we het eenmaal doorhadden zijn we uiteindelijk heel lang bezig geweest met het bedenken van een idee, achteraf vond ik het iets te lang want ik heb ongeveer de helft van het project niet gecodeerd. Dat komt achteraf denk ik, omdat we te veel rekening hebben gehouden met wat docenten en Ronald zeiden, waardoor we best lang geen keuze konden maken over wat nu de beste oplossing was. 
+
+Uiteindelijk zijn we begonnen met het maken van een prototype, wat opzich best snel ging, alleen hadden we achteraf niet met de twee front-enders samen moeten werken in hetzelfde bestand vanwege merge conflicten. Elke keer wanneer we feedback kregen werden er aanpassingen gemaakt aan het ontwerp, waardoor we maar één keer een uitgewerkt concept hebben gemaakt wat op het einde was. Ik denk dat dit een vrij normale workflow is, alleen ik had het niet van tevoren verwacht, wat best wel frustratie heeft opgeleverd.
+
+Ik heb super veel geleerd over werken met een opdrachtgever, omdat ik dat nog nooit eerder gedaan had. Ik wist bijvoorbeeld niet dat je er best tegenin kon gaan, ook was dat soms best lastig om te doen en dat is zeker een verbeterpunt voor in de toekomst. Gelukkig vond Ronald wel dat wij heel professioneel met hem zijn omgegaan en was hij uiteindelijk super tevreden met het eindproduct.
+
+Het samenwerken van de groep ging op zich best soepel. We hebben aan het begin van het project een duidelijke scheiding gemaakt tussen front-end en back-end, waardoor iedereen redelijk wist wat die moest doen. Het feit dat we een pagina hadden met twee front-enders maakte het wel lastig om samen te werken, maar Annika en ik hebben veel overlegd en gecheckt bij elkaar, waardoor we er prima doorheen kwamen. Het enige samenwerken wat ik beter vond kunnen was tussen front-end en back-end, vaak werkte we heel los van elkaar en nam de back-end het voor touw. Bijvoorbeeld bij de detailpagina in de chat kreeg ik te horen dat het klaar was en dat ik kon beginnen, zonder dat er van tevoren iets van communicatie was over hoe de html structuur voor ons het beste was geweest, waardoor er soms twee keer een html structuur is gemaakt. Gelukkig is dat totaal niet een groot probleem en in totaal viel het super erg mee.
+
+
+### conclusie
+
+De meesterproef is super leerzaam geweest. Ik heb veel geleerd over werken met opdrachtgevers en dat dat in de praktijk nooit erg soepel werkt. We hebben een hele leuke case gekregen, wel was er veel tijd nodig om de data te begrijpen, maar toen het kwartje eenmaal viel kwam het allemaal heel mooi samen en ik ben super trots op het eindresultaat. Ook vind ik dat de begeleiding van de docenten goed geregeld is: we kregen voor het grootste deel van het project vrijheid en af en toe was er tijd voor vragen als we die hadden en een keer in de week kregen we van Sanne hulp om hoe we het beste met Ronald om konden gaan en hoe we langs andere problemen konden komen. Het proces was heel leerzaam en terwijl we zo veel nieuwe dingen aan het leren en proberen waren hebben we ook een heel mooi eindresultaat bereikt en daar ben ik super trots op.
+
