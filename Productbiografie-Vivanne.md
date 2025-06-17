@@ -21,12 +21,7 @@ Belangrijke uitgangspunten zijn:
 
 ---
 
-<details>
-<summary>📅 Week 1 - Project start</summary>
-
-
-<details>
-<summary>Voorbereiding</summary>
+## 📅 Week 1 - Project start
 
 ### 🔍 Voorbereiding
 
@@ -84,11 +79,6 @@ _Dinsdag 13/05/25_
 **Afspraak voor volgende week**  
 - Eerst vakgebied -> dan beroepstaak  
 
-</details>
-
-<details>
-<summary>Ontwerp</summary>
-
 ### 🎨 Ontwerp
 
 Met het eerste ontwerp bieden we zowel een zoekbalk als een vragenlijst aan, zodat elke gebruiker op een manier die bij hen past door de informatie kan navigeren.
@@ -98,11 +88,6 @@ Met het eerste ontwerp bieden we zowel een zoekbalk als een vragenlijst aan, zod
 Tijdens het ontwerpen merkte ik dat er toch wat miscommunicatie was over de flow van het project en hoe de logica van de schermen en achterkant in elkaar zou zitten. Daarom heb ik een eerste versie van een flowchart gemaakt om die logica te verduidelijken.
 
 ![Flowchart](https://github.com/user-attachments/assets/e2678404-0bb3-4d9e-85ad-dd54d60f322a)
-
-</details>
-
-<details>
-<summary>Code</summary>
 
 ### ⌨️ Code
 
@@ -204,10 +189,6 @@ Hier een voorbeeld van de JSON structuur:
 }
 ```
 
-</details>
-<details>
-<summary>Testen</summary>
-
 ### 🚀 Testen
 
 In de loop van de week hadden Annika en Lorenzo allebei een apart statisch prototype gemaakt, waarvan we er 1 gingen gebruiken om mee te testen. Hiervan heb ik helaas geen fotos meer. Wel heb ik de interview vragen en wat uitkomsten daarvan nog. 
@@ -235,7 +216,6 @@ Visual, Tech, Interaction -> denk aan de keuze semester opties! Globale manier v
  Ja, dit kan per situatie anders zijn. Niet teveel resultaten op het einde maar wel de mogelijkheid hebben om gerelateerde cards te zien zodat je kan uitkiezen welke methode voor jou misschien het beste is. Niet een directe opdracht: GEBRUIK DIT. Aka goed gefilterd.
 STEL TUSSEN 3-5 VRAGEN, DAAR ZOU HET UIT MOETEN KOMEN. Meer dan dat maakt het langdradig. 
 
-</details>
 
 ### 🗣️ Conclusie na meeting Ronald
 
@@ -250,10 +230,7 @@ Backend:
 
 ---
 
-</details>
-
-<details>
-<summary>📅 Week 2 — Filters en API integratie</summary>
+## 📅 Week 2 — Filters en API integratie
 
 ### Ontwerp
 
@@ -359,9 +336,7 @@ export function parseFiltersFromQuery(filterQuery) {
   return filters;
 }
 ```
- 
-<details>
-<summary>Feedback</summary>
+
 ### 🗣️ Feedback
 
 Hier kan je het niet zien omdat het al gefixt was, maar omdat de filters dynamisch werden ingeladen kwamen we erachter dat de data inconsistent was in de benaming. Tijdens de feedback met Ronald hebben we dit benoemd en heb ik samen met hem in de database gekeken naar de aanpassingen die gemaakt moesten worden. Verder was hij heel blij met het resultaat wat hier uit was gekomen en tevreden over de toekomstbestendige code.
@@ -376,16 +351,10 @@ De AI was nog niet geoptimaliseerd, maar toonde wel veel voortgang en was al een
 - Color classes in backend mee geven per expertise die wordt gebruikt in de data.
 - Termen doorlinken op detailpagina
 
-</details>
+---
 
-</details>
+## 📅 Week 3 — Backend functionaliteiten uitwerken
 
-<details>
-
-<summary>📅 Week 3 — Backend functionaliteiten uitwerken</summary>
-
-<details>
-<summary>Code</summary>
 
 ### Code
 
@@ -447,12 +416,6 @@ export async function getDetailData(id) {
 }
 ```
 
-
-</details>
-
-<details>
-<summary>Feedback</summary>
-
 ### Feedbackgesprek
 
 De detailpagina was nog niet vormgegeven. Voor volgende week was dat wel een belangrijk punt. Daarnaast werkte de ai met statische reacties. Hier gaat Dante weer mee verder volgende week samen met het live zetten van de site. Lorenzo en Annika waren deze week bezig met of de kaartjes, chat ui of filters. Ronald heeft ons verteld dat we wel echt even een soort eindsprint moeten trekken. Hij was blij met hij zag, maar het was zeker nog niet af. De echte conversatie miste is deze versie nogal. 
@@ -469,13 +432,9 @@ De detailpagina was nog niet vormgegeven. Voor volgende week was dat wel een bel
 
 Het ligt eraan hoe lang ik bezig ben met de opslaan functie, anders zou ik de frontend als ze het nodig hebben nog kunnen helpen door de detailpagina te maken. Het design is er al, dus daar hoeft niet meer over nagedacht te worden. Ook zou de detail samen met de backend nog wat probleempjes kunnen opleveren ivm de gerelateerde kaarten, waardoor ik toch al bezig ben met de pagina structuur in orde brengen. Misschien kan ik dan net zo goed ook de frontend ervan meepakken als dat nodig is. Lorenzo en Annika zijn nog druk bezig met de overzichtspagina op orde krijgen voor desktop als mobiel. 
 
-</details>
+---
 
-
-</details>
-
-<details>
-<summary>📅 Week 4 — Laatste lootjes</summary>
+## 📅 Week 4 — Laatste lootjes
 
 ### Voortgang
 
@@ -498,17 +457,22 @@ Lorenzo is naar Declan gestapt om advies te vragen, en kwam toen terug met het i
 
 ### 🗣️ Eindpresentatie en feedback
 
-Omdat een van mijn leerdoelen presenteren was, heb ik de hele presentatie alleen gedaan. Iets wat ik tijdens mijn vorige minor echt niet durfde. Toen klapte ik altijd dicht en verschuilde ik als het ware achter Sybren zijn presentatie skills. Ik had me de dag van te voren heel goed en lang voorbereid door hardop tegen mezelf te praten en het hele verhaal meerdere keren opnieuw te houden. Toen ik echter vooraan stond en naast Ronald ook nog het andere groepje kwam kijken naar de presentatie klapte ik dicht en kon ik mijn hele verhaal niet meer terughalen. 
-Ik kon nog wel een soort verhaal houden en volgens Annika en Lorenzo was er niks van te merken, maar zelf wist ik natuurlijk dat het niet net zo goed ging als de dag ervoor en ik eigenlijk de hele presentatie chaos in m'n hoofd had.
+Omdat een van mijn leerdoelen presenteren was, heb ik de hele presentatie alleen gedaan. Iets wat ik tijdens mijn vorige minor echt niet durfde. Toen klapte ik altijd dicht en verschuilde ik als het ware achter Sybren zijn presentatie skills. Natuurlijk stonden Lorenzo, Annika en Dante ook naast me vooraan de klas en sprong Dante in als hij merkte dat ik er niet uitkwam, maar in principe hield ik het verhaal. Ik had me de dag van te voren heel goed en lang voorbereid door hardop tegen mezelf te praten en het hele verhaal meerdere keren opnieuw te houden. Toen ik echter vooraan stond en naast Ronald ook nog het andere groepje kwam kijken naar de presentatie klapte ik dicht en kon ik mijn hele verhaal niet meer terughalen. 
+Ik kon nog wel een soort verhaal houden en volgens Annika en Lorenzo was er niks van te merken, maar zelf wist ik natuurlijk dat het niet net zo goed ging als de dag ervoor en ik eigenlijk de hele presentatie chaos in m'n hoofd had. Gelukkig had Ronald het ook niet zo zeer door en kregen we heel veel positieve feedback.
 
-</details>
+Met het andere groepje zijn we gelijk geëindigd. We hadden 2 verschillende kanten uitgewerkt die op hun eigen manier goed werkte. 
 
-<details>
-<summary>🌱 Toekomstplannen</summary>
-### Voortgang
-- [Voortgang geboekt in week 5]
+## 🌱 Toekomst
+### Hoe kunnen andere mensen dit project verder oppakken?
 
-### 🌱 Toekomstplannen
-- [Plannen voor doorontwikkeling of vervolgprojecten]
+- Data compleet maken met Krijn
+- Dante blijft contact persoon voor toegang api enzo
+- De nieuwe programmeurs moeten hun eigen api keys. 
+- Installatie procedure staat in de read me in onze GitHub pagina
+- Meer expertises? -> laat codeurs naar class-controller.js kijken over hoe het werkt. In de css variabelen worden de kleurcodes toegevoegd aan de verschillende expertises
 
-</details>
+### Wat hadden we nog extra willen doen als we veel meer tijd hadden?
+
+- Andere mogelijkheden naast ai hebben we niet goed kunnen testen. We hebben dit gebaseerd op interviews en een statisch prototype. 
+- Custom Ai bouwen buiten de handjes van openAI, ivm datalekken.
+- Werken met een complete dataset.
