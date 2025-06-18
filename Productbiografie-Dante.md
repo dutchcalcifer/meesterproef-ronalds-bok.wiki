@@ -15,9 +15,9 @@ Productbiografie voor de Meesterproef van Dante Piekart
 
 #### Opdracht
 
-Dit is de product­biografie van mijn proces tijdens de Meesterproef. Ik werkte samen met **Annika, Lorenzo en Vivanne** onder leiding van opdrachtgever **Ronald Merkuur** (docent CMD). Ons doel: een toegankelijke website voor studenten, docenten en andere CMD-opleidingen met informatie over _alles_ wat met CMD te maken heeft – van termen en methoden tot beroepstaken. De site moet eenvoudig te gebruiken zijn en een rustige uitstraling hebben, zodat alle kennis­groepen snel vinden wat ze zoeken.
+Dit is de product­biografie van mijn proces tijdens de Meesterproef. Ik werkte samen met **Annika, Lorenzo en Vivanne** onder leiding van opdrachtgever **Ronald Merkuur** (docent CMD). Ons doel: een toegankelijke website voor studenten, docenten en andere CMD-opleidingen maken met informatie over _alles_ wat met CMD te maken heeft. Van termen en methoden tot beroepstaken. De site moet eenvoudig te gebruiken zijn en een rustige uitstraling hebben, zodat alle kennis­groepen snel vinden waarnaar ze zoeken.
 
-> Mijn persoonlijke leerdoelen en refle­cties vind je op mijn [Weekly Nerd-site](https://dutchcalcifer.github.io/weekly-nerd/).
+> Mijn persoonlijke leerdoelen en refle­ctie vind je op mijn [Weekly Nerd-site](https://dutchcalcifer.github.io/weekly-nerd/).
 
 ---
 
@@ -25,7 +25,7 @@ Dit is de product­biografie van mijn proces tijdens de Meesterproef. Ik werkte 
 
 Maandag trapten we af met een voorbereiding op het eerste gesprek met Ronald. We hadden al een introductie van alle opdracht­gevers gehad, dus we hadden al een beeld van het eindproduct.
 
-Voor het projectbeheer kozen we **Trello**. Hier loggen we taken, vragen en issues. Achteraf hadden we het bord vaker kunnen bijwerken, maar het hielp ons toch om overzicht te houden.
+Voor de documentatie kozen we **Trello**. Hier loggen we taken, vragen en issues. Achteraf hadden we het bord vaker kunnen bijwerken, maar het hielp ons toch om overzicht te houden.
 
 <img src="https://i.imgur.com/1uumxYy.jpeg" height="500">
 
@@ -40,14 +40,14 @@ Na de briefing volgde meteen onze eerste (en zeker niet laatste) brainstormsessi
 1. De **design challenge** formuleren.
 2. Een eerste schets maken van het ontwerp en de interactie.
 
-Na een _Crazy 8_-ronde (acht snelle schetsen in acht minuten) ontstond het idee voor een Google-achtige zoek­ervaring met twee flows:
+Na een _Crazy 8_-ronde (acht snelle schetsen in acht minuten) ontstond het idee voor een Google-achtige website met twee flows:
 
 - **Simpele flow** – voor wie al weet wat hij zoekt.  
   Een zoekbalk plus resultaat­scherm met webshop-achtige filters.
 - **Geavanceerde flow** – voor wie nog oriën­teert.  
   Een vragenlijst levert een gecureerde lijst resultaten op.
 
-Ik stelde voor om AI in te zetten voor de vragenlijst. Het team was sceptisch, maar ik wilde dit onderzoeken en vroeg vrijdag toestemming aan Ronald.
+Ik stelde voor om AI te gebruiken voor de vragenlijst. Het team was sceptisch, maar ik wilde dit onderzoeken en vroeg vrijdag toestemming aan Ronald.
 
 > **Design challenge**  
 > _“Help de gebruiker via conversatie de juiste beroepstaak of het juiste onderwerp te vinden.”_
@@ -70,19 +70,19 @@ _Foto’s van de brainstorm vind je hieronder._
 
 ### Gebruikersonderzoek
 
-Donderdag hielden we in de Medialounge een korte validatie­sessie met eerste- en derdejaars studenten, en docenten. Uitkomst: iedereen was enthousiast over een “CMD-database”, maar docenten twijfelen aan de meerwaarde van een vragenlijst – zij verwachten vooral de snelle zoekbalk te gebruiken. We nemen dit mee, maar focussen voorlopig op beide flows.
+Donderdag hielden we in de Medialounge een kort onderzoek met eerste- en derdejaars studenten, en docenten. Uitkomst: iedereen was enthousiast over een “CMD-database”, maar docenten twijfelen aan de meerwaarde van een vragenlijst. Zij verwachten vooral de snelle zoekbalk te gebruiken. We nemen dit mee, maar focussen voorlopig op beide flows.
 
 ---
 
 ### Database
 
-Halverwege de week kregen we toegang tot de bestaande **Consensus-database** (onderhouden Krijn Hoetmer). Ronald's voorkeur gaat uit van Excel als invoer­tool; via een API lezen wij de gegevens in. We onderzoeken nu welke structuur – termen, categorieën, relaties – het beste aansluiten op onze zoek­functionaliteit.
+Halverwege de week kregen we toegang tot de bestaande **Directus-database** (onderhouden door Krijn Hoetmer). Ronald's voorkeur gaat uit van Excel als invoer­tool. Directus laad de Excel in, en wij kunnen door middel van een API key data ophalen. We onderzoeken nu welke structuur, termen, categorieën, en relaties het beste aansluiten op onze zoek­functionaliteit.
 
 ---
 
 ### Project-setup
 
-Vrijdag stonden de fundamenten van onze code­base:
+Vrijdag stond de basis van onze code­base:
 
 - **Folder­structuur**
 - **Routing & controllers**
@@ -91,7 +91,7 @@ Vrijdag stonden de fundamenten van onze code­base:
 
 <img src="https://i.imgur.com/kvCtmYH.jpeg" height="500">
 
-Geïnstalleerde npm-packages:
+Geïnstalleerde npm-packages (voor nu):
 
 | Package               | Doel                                     |
 | --------------------- | ---------------------------------------- |
@@ -104,6 +104,8 @@ Geïnstalleerde npm-packages:
 
 Met deze basis konden we al ruwe data ophalen en tonen (nog zonder styling).
 
+De volledige package lijst is terug te lezen in de `README.md`.
+
 ---
 
 ### Feedback, voortgang & volgende week
@@ -115,8 +117,8 @@ Met deze basis konden we al ruwe data ophalen en tonen (nog zonder styling).
 
   - Design challenge opgesteld
   - Eerste gebruikersonderzoek afgerond
-  - Koppeling met Consensus-database gelegd
-  - Project-setup voltooid
+  - Koppeling met Directus database gelegd
+  - Project setup voltooid
 
 - **Focus voor week 2**
   - Experimenteren met AI-gestuurde vragenlijst
@@ -135,16 +137,16 @@ Met deze basis konden we al ruwe data ophalen en tonen (nog zonder styling).
 
 ### Focus deze week
 
-Eerste AI-prototype bouwen met de **OpenAI-API**: een chatbot die CMD-data begrijpt en de gebruiker gericht helpt zoeken.
+Eerste AI-prototype bouwen met de **OpenAI-API**, en een chatbot bouwen die CMD-data begrijpt en de gebruiker gericht helpt zoeken.
 
 ---
 
 ### Onderzoek
 
-Tijdens het feedbackmoment op vrijdag bleek Ronald **enthousiast** te zijn over AI-experimenten. Ik besloot de **OpenAI-API** te verkennen.
+Tijdens het feedbackmoment op vrijdag bleek Ronald **enthousiast** te zijn over AI experimenten. Ik besloot de **OpenAI-API** te verkennen.
 
-- OpenAI-account opgewaardeerd met € 5, API-key aangemaakt.
-- Aparte `gpt-controller` geschreven om requests te sturen vanuit onze Express-app.
+- OpenAI account opgewaardeerd met €5, API-key aangemaakt.
+- Aparte `gpt-controller` geschreven om requests te sturen vanuit onze Express app.
 
 In de Medialounge deed ik een mini-survey:
 
@@ -166,14 +168,14 @@ Oplossing:
 
 1. **Embeddings**
 
-   - JSON-records omgezet naar vector­representaties met `text-embedding-3-small`.
-   - Vectors opgeslagen in een lokaal indexbestand (cosinus­similariteit via `compute-cosine-similarity`).
+   - JSON-records omgezet naar vector­s met `text-embedding-3-large`.
+   - Vectors opgeslagen in een lokaal indexbestand (cosinus­similariteit via `compute-cosine-similarity` npm package).
 
 2. **Zoek-flow**
    - Gebruikersvraag: top 10 meest relevante records ophalen.
    - Alleen deze subset meegeven in de prompt.
 
-Resultaat: Minder token-verbruik per query.
+Resultaat: Minder token-verbruik per query, en dus minder kosten.
 
 ---
 
@@ -181,7 +183,7 @@ Resultaat: Minder token-verbruik per query.
 
 Het lukte om een werkende **CMD-AI chat** op te zetten:
 
-- Backend-routes: `/chat` (GET UI) & `/api/chat` (POST messages).
+- Backend-routes: `/chat` (GET UI) & `/chat` (POST messages).
 - Chat‐UI minimalistisch EJS-template (nog zonder styling).
 - AI kan live data inzien en verwijst naar database-entries.
 
@@ -194,16 +196,16 @@ Het lukte om een werkende **CMD-AI chat** op te zetten:
 ### Feedback, voortgang & vooruitblik
 
 - **Feedback**  
-  Ronald was onder de indruk van de demo en wil komende week dieper ingaan op use-cases.
+  Ronald was onder de indruk van de demo en wil komende week dieper ingaan op feedback.
 
 - **Voortgang deze week**
 
   - OpenAI-API geïmplementeerd
-  - Embedding-index opgezet
-  - Eerste chatbot-prototype werkend
+  - Embedding opgezet
+  - Eerste chatbot prototype werkt
 
 - **Focus week 3**  
-  Wachten op Ronalds feedback en scenario’s verfijnen.
+  Wachten op Ronalds feedback.
 
 </details>
 
@@ -213,7 +215,7 @@ Het lukte om een werkende **CMD-AI chat** op te zetten:
 ### Feedback Ronald
 
 Vrijdag toonde ik Ronald het AI-prototype. De bot beantwoordde zijn testvragen **super accuraat**.  
-Maandag volgde een extra feedback­moment: Ronald prees de functionaliteit, maar merkte op dat de AI té veel taken automatiseert waardoor Vivanne minder werk overhoudt. We besloten de AI te **limiteren, niet schrappen** – de bot blijft de gebruiker begeleiden, maar voert niet meer het volledige zoek- en filterproces zelfstandig uit.
+Maandag volgde een extra feedback­moment: Ronald prees de functionaliteit, maar merkte op dat de AI té veel taken automatiseert waardoor Vivanne minder werk overhoudt. We besloten de AI te **limiteren, niet schrappen**. De bot blijft de gebruiker begeleiden, maar voert niet meer het volledige zoek en filterproces zelfstandig uit.
 
 ---
 
@@ -241,7 +243,7 @@ Maandag volgde een extra feedback­moment: Ronald prees de functionaliteit, maar
    - Geeft termuitleg en suggesties.
    - Stelt gerichte vervolgvragen.
    - Genereert uiteindelijk **URL-filters** die de front-end toepast om kaarten te tonen.
-   - Voert zelf géén databasequery meer uit → lagere kosten & duidelijk werkverdeling.
+   - Voert zelf géén databasequery meer uit, maar voert het af naar Fuse.js.
 
 ---
 
@@ -295,7 +297,7 @@ Deze week richtte ik me op een betere UX voor de chat. Ronald miste de mogelijkh
   - Bij paginalaad wordt de array geparset en gerenderd.
   - In de UI staat een “Gesprek wissen”-knop die `localStorage.removeItem('messages')` aanroept.
 
-### Bugfix-ronde – AI-hallucinaties
+### Bug fixen – AI-hallucinaties
 
 Een hardnekkige bug: wanneer de gebruiker een vage term invoert, beweert de bot soms tóch een resultaat te hebben (“hallucinatie”) en genereert een lege zoekquery.
 
@@ -303,12 +305,14 @@ Een hardnekkige bug: wanneer de gebruiker een vage term invoert, beweert de bot 
 
 - Aanpassingen aan prompt en variabelen die worden inggeladen vanuit de vectors.
 
-Deze iteraties kostten tijd, maar eind van de week draaide de bot robuust genoeg voor een nieuwe demo.
+Deze aanpassingen aan de prompt was meer trail and error dan een specifiek iets wat ik kon fixen.
+
+Deze iteraties kostten tijd, maar aan het einde van de week draaide de bot robuust genoeg voor een nieuwe demo.
 
 ### Feedback, voortgang & vooruitblik
 
 - **Feedback**  
-  Ronald complimenteerde de stabiliteit én het bewaren van chatgeschiedenis. Hij ziet nog kleine UI-issues maar de backend is zo goed als klaar.
+  Ronald complimenteerde de stabiliteit én het bewaren van chatgeschiedenis. Hij ziet nog kleine UI-issues maar de backend is zo goed als af.
 
 - **Voortgang deze week**
 
@@ -316,7 +320,8 @@ Deze iteraties kostten tijd, maar eind van de week draaide de bot robuust genoeg
   - Prompt & controller bijgewerkt om AI-hallucinaties te beperken
 
 - **Focus week 5**
-  - Front-end fine-tuning
+  - Fine-tuning
+  - Afronden
 
 </details>
 
@@ -329,26 +334,28 @@ Deze laatste week focuste ik op “polish”:
 
 - Redundant code verwijderd
 - Comments toegevoegd
-- Merge-conflicts opgelost
+- Merge-conflicts oplossen
 
 ### Oplevering (donderdag)
 
 We demonstreerden **Knowledge AI** live bij Ronald. Hij testte:
 
-1. Snelzoek-flow (“Ik zoek crazy 8” → Crazy 8).
-2. Chat-flow met onduidelijke term (“onderzoek methode waar je in 8 minuten 8 schetsen moet maken” → Crazy 8).
-3. Refresh → chatgeschiedenis bleek netjes behouden.
+1. Snelzoek-flow (“Ik zoek crazy 8” > Crazy 8).
+2. Chat-flow met onduidelijke term (“onderzoek methode waar je in 8 minuten 8 schetsen moet maken” > Crazy 8).
+3. Refresh > chatgeschiedenis bleek netjes behouden.
+4. Filters (gemaakt door Vivanne)
 
-Ronald was erg tevreden.
+Ronald was erg tevreden. Zeker aangezien het mij nog wat gelukt in korte tijd de website live te zetten.
+
+**Live-versie**: <https://kai.dantepiekart.nl/>
 
 ### Toekomst
 
-- **Live-versie**: <https://kai.dantepiekart.nl/>
-- Ik blijf aanspreekpunt voor bugreports en denk mee als Ronald de tool breder wil uitrollen (hosting, databijvulling, etc).
+- Ik blijf een aanspreekpunt voor Ronald, en ik denk mee als Ronald de tool breder wilt uitrollen (hosting, databijvulling, etc).
 
 ### Conclusie
 
-De conclusie op mijn leerdoelen zijn terug te vinden in mijn Weekly Nerd.
+De conclusie en reflectie op mijn leerdoelen zijn terug te vinden in mijn Weekly Nerd.
 
 Ik ben super blij met het eindresultaat, en ik hoop dan Ronald besluit dit project echt te gaan gebruiken binnen CMD.
 
